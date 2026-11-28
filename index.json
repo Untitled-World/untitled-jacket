@@ -1,0 +1,6060 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-jacket",
+  "kind": "jacket",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T06:05:48.743798+00:00",
+  "bundleCount": 744,
+  "fileCount": 756,
+  "totalBytes": 456162497,
+  "files": [
+    {
+      "path": "jacket_s_001/jacket_s_001.png",
+      "bundleName": "music/jacket/jacket_s_001",
+      "sha256": "b1ff361a0c84ff626d0fa912c3ba32d5100c0cb85710cc9f3ce364ea46aa611d",
+      "size": 898491,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_002/jacket_s_002.png",
+      "bundleName": "music/jacket/jacket_s_002",
+      "sha256": "a8959ed79d4b7c93c3f2b06c158aa964bfbc2583f79f50d869c70cb5d08619eb",
+      "size": 883792,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_003/jacket_s_003.png",
+      "bundleName": "music/jacket/jacket_s_003",
+      "sha256": "436115d6aadb697bf2fe04e037174245869a8480c6f4bc2f59f8a94b4411d19c",
+      "size": 727232,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_006/jacket_s_006.png",
+      "bundleName": "music/jacket/jacket_s_006",
+      "sha256": "351547649fb235b681d8061b5d402908d556cf6b9673883ae02b45403a81f24b",
+      "size": 824714,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_008/jacket_s_008.png",
+      "bundleName": "music/jacket/jacket_s_008",
+      "sha256": "5e99748994e7c897c47a7b9e86123e2041984bd7472cbf1576023f4c5d4b65e3",
+      "size": 703115,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_010/jacket_s_010.png",
+      "bundleName": "music/jacket/jacket_s_010",
+      "sha256": "d206f528bec46882850879bc1d40c8cd6716f4ac056a5672673da559680ffacf",
+      "size": 254189,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_011/jacket_s_011.png",
+      "bundleName": "music/jacket/jacket_s_011",
+      "sha256": "477ace97208ca6ce42219051f01c963d4af02e89cb9eb73932e567f6f2bbd033",
+      "size": 309971,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_013/jacket_s_013.png",
+      "bundleName": "music/jacket/jacket_s_013",
+      "sha256": "997b6f9624cb5e23d59bf69e9491dad0319a100ee7c6d007fc54eda678a4df17",
+      "size": 604152,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_015/jacket_s_015.png",
+      "bundleName": "music/jacket/jacket_s_015",
+      "sha256": "f271e37258ab751d7a742022dccb216f9d7ed9ac1fb4688a92e06e6f2dd46931",
+      "size": 69903,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_018/jacket_s_018.png",
+      "bundleName": "music/jacket/jacket_s_018",
+      "sha256": "f4ac0bfc546c28633e4265596699978472b30f1476cc15f66383049ccb93374d",
+      "size": 653044,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_019/jacket_s_019_vs_01.png",
+      "bundleName": "music/jacket/jacket_s_019",
+      "sha256": "47b89f91354bef5cd4552949428e4a345a39c9a864c33d6280868656b80a7946",
+      "size": 515084,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_019/jacket_s_019.png",
+      "bundleName": "music/jacket/jacket_s_019",
+      "sha256": "d5db3064cdf170437a6c942fbcdf58d34d7a806922fddc571afabab8a4fbcd2c",
+      "size": 565909,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_021/jacket_s_021.png",
+      "bundleName": "music/jacket/jacket_s_021",
+      "sha256": "671794d09de2f59a07020c35c6c7d04a21323fa7c12b0c3d3dde0ea0001e37a8",
+      "size": 278487,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_022/jacket_s_022.png",
+      "bundleName": "music/jacket/jacket_s_022",
+      "sha256": "e572e6c3c9851647140071e09a718f0bea46d8e56931d3dcd6af5a80bd7aec5d",
+      "size": 523095,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_026/jacket_s_026.png",
+      "bundleName": "music/jacket/jacket_s_026",
+      "sha256": "ef976101c60ebfd66045748a9a628364a5a621d5089a4f9ee96dd4c81e090a39",
+      "size": 793626,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_027/jacket_s_027.png",
+      "bundleName": "music/jacket/jacket_s_027",
+      "sha256": "cbccce2a75b924fb664c3419f40d097562d447148081e10a932b91dcec874f07",
+      "size": 820327,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_028/jacket_s_028.png",
+      "bundleName": "music/jacket/jacket_s_028",
+      "sha256": "ca15a3ed338e2e87339e0a68ad2627719e9a057cdca85d14211b22ef33a885a4",
+      "size": 1230287,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_036/jacket_s_036.png",
+      "bundleName": "music/jacket/jacket_s_036",
+      "sha256": "2ba1fdacdf5eb12fc34608794ea8b141fd7b97c7bacb1bbee9b72ba36033848a",
+      "size": 449491,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_038/jacket_s_038.png",
+      "bundleName": "music/jacket/jacket_s_038",
+      "sha256": "0d88ec58b67768c6ce87172a4d7e4e168b8a62972754affdcce0ec88c485c7f1",
+      "size": 281902,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_041/jacket_s_041.png",
+      "bundleName": "music/jacket/jacket_s_041",
+      "sha256": "ceb8c6dc1fb26cbdc940515a15b494d08e0d5afbc20c02309d05f3a4179ece18",
+      "size": 416356,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_043/jacket_s_043.png",
+      "bundleName": "music/jacket/jacket_s_043",
+      "sha256": "adcd67f164e154ffc396e28564243f7f5373492e8cd49b03b55ece4564ffff0f",
+      "size": 524384,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_044/jacket_s_044.png",
+      "bundleName": "music/jacket/jacket_s_044",
+      "sha256": "a78bc3c1fb94108311175a6ae63cd6daf4908e34a60193464b1c81af1a55d60c",
+      "size": 652328,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_045/jacket_s_045.png",
+      "bundleName": "music/jacket/jacket_s_045",
+      "sha256": "c5ca2170936cd3c7508832f2f3cba8beddea63b5edb1fd7a23bcc208833f81ff",
+      "size": 537708,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_046/jacket_s_046.png",
+      "bundleName": "music/jacket/jacket_s_046",
+      "sha256": "cc68f6d42924e489ce585e67ba955ab1828ab9393ff4f9e107eb8bf098244a5d",
+      "size": 755012,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_047/jacket_s_047.png",
+      "bundleName": "music/jacket/jacket_s_047",
+      "sha256": "6ce5e384345e370bc74661e9c5f6e4835bce33253e23c3b530b3517769f2de56",
+      "size": 861831,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_048/jacket_s_048.png",
+      "bundleName": "music/jacket/jacket_s_048",
+      "sha256": "e98365a020505ab8205080a40254ad1f5faf70cae9661528628a720bfeb768bc",
+      "size": 680277,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_049/jacket_s_049.png",
+      "bundleName": "music/jacket/jacket_s_049",
+      "sha256": "7e31b341ee56f0a57098bfaceee1b28ec9ac7613e6a6a4fa0096b6b42209a1d7",
+      "size": 733800,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_050/jacket_s_050.png",
+      "bundleName": "music/jacket/jacket_s_050",
+      "sha256": "34ec6d29da175747102312deb1f0020702d201f13ee33aa5159f1c02da54f752",
+      "size": 566331,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_051/jacket_s_051.png",
+      "bundleName": "music/jacket/jacket_s_051",
+      "sha256": "0d34711b01529ae60c78f50f7a5ec968be2b607e24b15b17409aece1d77137d5",
+      "size": 474031,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_052/jacket_s_052.png",
+      "bundleName": "music/jacket/jacket_s_052",
+      "sha256": "042c79b1f1696156faaa3ddbe3c56e94ff803282c1131ed5be6471cd72e50d09",
+      "size": 596537,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_054/jacket_s_054.png",
+      "bundleName": "music/jacket/jacket_s_054",
+      "sha256": "e80a4dd9e62dda3d700f9f7764eca7ed34c6935212957a1a42948e342148bd01",
+      "size": 718235,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_055/jacket_s_055.png",
+      "bundleName": "music/jacket/jacket_s_055",
+      "sha256": "07c2b72a3589ef7a81e849b7e7c16184e5117bceb64ac2554344a1f4723ab540",
+      "size": 592023,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_057/jacket_s_057.png",
+      "bundleName": "music/jacket/jacket_s_057",
+      "sha256": "42ebd7b2ce6b282f5a82a7daa4da7c01e0bf859520fbbd15731c4e39631d4635",
+      "size": 398098,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_060/jacket_s_060.png",
+      "bundleName": "music/jacket/jacket_s_060",
+      "sha256": "95001546129fd31222e7c359a535f61521bf8195f1fed32df7ae5078baaaedf4",
+      "size": 1002073,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_061/jacket_s_061.png",
+      "bundleName": "music/jacket/jacket_s_061",
+      "sha256": "b084fc566e578b85892e5ef4206fec6e02f6c2d08ac1d9929e5eb3125e71cf8d",
+      "size": 774547,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_062/jacket_s_062.png",
+      "bundleName": "music/jacket/jacket_s_062",
+      "sha256": "3f0cad266369b824eb69520536798383f1412c3537627fc94a9a95133af321a7",
+      "size": 694148,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_063/jacket_s_063.png",
+      "bundleName": "music/jacket/jacket_s_063",
+      "sha256": "5201e16d4d60aace37902e7510df1f00a1ca556e7ec430e61d225da6278f0c77",
+      "size": 770563,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_064/jacket_s_064.png",
+      "bundleName": "music/jacket/jacket_s_064",
+      "sha256": "2f19461c4c1e9c0f1b7b5d2fb34d29266e04bbec0a59178c6cbd54959041ddc1",
+      "size": 959272,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_066/jacket_s_066.png",
+      "bundleName": "music/jacket/jacket_s_066",
+      "sha256": "66fae315db0bc958aeaf27195956d0aa9c73f044ce163633d812057876254d19",
+      "size": 340056,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_067/jacket_s_067.png",
+      "bundleName": "music/jacket/jacket_s_067",
+      "sha256": "e9d0a9327bede1b7ca08514c76fdc0964b23098516b96e1619d378d5ff426d6c",
+      "size": 883967,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_068/jacket_s_068.png",
+      "bundleName": "music/jacket/jacket_s_068",
+      "sha256": "9eb64aeabaa524f5c127274466aa8c1c958f28cf038dc74519f077829118fbb6",
+      "size": 240119,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_069/jacket_s_069.png",
+      "bundleName": "music/jacket/jacket_s_069",
+      "sha256": "628440afdf7651e4446621b716c7cd6ce9b63736cbacd3c0002fa96720c68ba6",
+      "size": 746874,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_069/jacket_s_069_es_collab.png",
+      "bundleName": "music/jacket/jacket_s_069",
+      "sha256": "9d11f08918c06b131e08ecfcded9b3c54eb547610f929484740ca44b0d3c66ca",
+      "size": 928181,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_070/jacket_s_070.png",
+      "bundleName": "music/jacket/jacket_s_070",
+      "sha256": "4e5846551bcae43c11cf5601b0ebce0a18eb8a17700b3e2424631ff67eb3ce3c",
+      "size": 424114,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_071/jacket_s_071.png",
+      "bundleName": "music/jacket/jacket_s_071",
+      "sha256": "dc485d08a9c61a640f683578595ed0454e1eaeabbfbbc916399d08e797063579",
+      "size": 737593,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_072/jacket_s_072.png",
+      "bundleName": "music/jacket/jacket_s_072",
+      "sha256": "4d13420d80de8eadc102e4db71dd44c1f2a5a7cc1d5117df17bb5bf844c7b02e",
+      "size": 705979,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_073/jacket_s_073.png",
+      "bundleName": "music/jacket/jacket_s_073",
+      "sha256": "04b787422e5f9d7de3ac8314135782343013e2615401c32c1c371531b30d94ed",
+      "size": 647399,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_074/jacket_s_074.png",
+      "bundleName": "music/jacket/jacket_s_074",
+      "sha256": "8dd1002416fda891c246fecf553cdf98cdc2a0a9406a6c20997a69d83e4ddf21",
+      "size": 711524,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_075/jacket_s_075.png",
+      "bundleName": "music/jacket/jacket_s_075",
+      "sha256": "57fe948e0e9b5943af54ca41fd5fbad4276a543475cad0fb8ec55d4f16461f38",
+      "size": 539334,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_076/jacket_s_076.png",
+      "bundleName": "music/jacket/jacket_s_076",
+      "sha256": "ce76f954435129b37b4109902e168689e7d0cb3f36a052537c1c5655ac787cef",
+      "size": 166727,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_077/jacket_s_077.png",
+      "bundleName": "music/jacket/jacket_s_077",
+      "sha256": "ac3df090f803dfc9d41d392e644c218a2b31f9c58e1b0853c895c3fc62079f46",
+      "size": 471055,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_078/jacket_s_078.png",
+      "bundleName": "music/jacket/jacket_s_078",
+      "sha256": "e0030e07b232927f16a17c3efc0e17d5f9fca748ffdce7ba9cbb1a3f84c2e35d",
+      "size": 656099,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_081/jacket_s_081.png",
+      "bundleName": "music/jacket/jacket_s_081",
+      "sha256": "e30450d604cb474b20a8c107b9f0f26659a50e049cec05ceb84ab1792b31fafa",
+      "size": 849163,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_082/jacket_s_082.png",
+      "bundleName": "music/jacket/jacket_s_082",
+      "sha256": "0525396399eb3be515543eb7e059306538964ee215164c2844f5e2140622e9c2",
+      "size": 332322,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_083/jacket_s_083.png",
+      "bundleName": "music/jacket/jacket_s_083",
+      "sha256": "1794515bf9d23ce7833fd075778ca0a7c97894baa36db2d3630f90d055d6919d",
+      "size": 708381,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_084/jacket_s_084.png",
+      "bundleName": "music/jacket/jacket_s_084",
+      "sha256": "ee4a4979813ce590aa28da8a55bf15f18dad064d649797d8f4dd0fa8d4251aac",
+      "size": 327669,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_085/jacket_s_085.png",
+      "bundleName": "music/jacket/jacket_s_085",
+      "sha256": "4e69429faf1e3839e05a989330b934e331dd3fd15f0c4e0c439afe9486f04c52",
+      "size": 791595,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_086/jacket_s_086.png",
+      "bundleName": "music/jacket/jacket_s_086",
+      "sha256": "1597bd41d3b91fd03b58ec12150a17dec07009a7cf3ae6ced8360b90f63d94ee",
+      "size": 805423,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_087/jacket_s_087.png",
+      "bundleName": "music/jacket/jacket_s_087",
+      "sha256": "96f62b038933e894a21adfc1ecbbd3775a4323c18e7f73c20752768b7ff6ed4a",
+      "size": 141814,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_088/jacket_s_088.png",
+      "bundleName": "music/jacket/jacket_s_088",
+      "sha256": "f3a99a42ac22660639612f12d0f7e3495ee535b8f92deca5c2acdc6e302d25f4",
+      "size": 418807,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_089/jacket_s_089.png",
+      "bundleName": "music/jacket/jacket_s_089",
+      "sha256": "0e6684604415b56de3896e05e5e70426d328650ca1b897db2a98b7d9e2031d03",
+      "size": 344613,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_090/jacket_s_090.png",
+      "bundleName": "music/jacket/jacket_s_090",
+      "sha256": "fcd216d3b7c570dc82c889200f6ee133a1ee0f7b77cd0de52f98091c1092bd88",
+      "size": 426364,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_091/jacket_s_091.png",
+      "bundleName": "music/jacket/jacket_s_091",
+      "sha256": "78954c47c34a4fa2d323f4c23336e20c5bb56bf39884ad2fec10d36e991df7c1",
+      "size": 517488,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_092/jacket_s_092.png",
+      "bundleName": "music/jacket/jacket_s_092",
+      "sha256": "2868c17f6eee274a4eeb91a8c93bc1d6ef918f02083ca45768ce84f8b8cac0b9",
+      "size": 1014546,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_093/jacket_s_093.png",
+      "bundleName": "music/jacket/jacket_s_093",
+      "sha256": "e87f09f1c357de934b972f72713fb737fd761f7f0d2a80f47c1610d8bd066f74",
+      "size": 723560,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_094/jacket_s_094.png",
+      "bundleName": "music/jacket/jacket_s_094",
+      "sha256": "24dd7314f6b3916d515908eefc77891b38f2069144c399de17a27e3e6a55f7d4",
+      "size": 455694,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_095/jacket_s_095.png",
+      "bundleName": "music/jacket/jacket_s_095",
+      "sha256": "8f6523bc04c118690e99716c13afe017c8b66613c05e361860608d977ccbdaae",
+      "size": 723639,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_096/jacket_s_096.png",
+      "bundleName": "music/jacket/jacket_s_096",
+      "sha256": "0dcdb171212eafee465280076789a2ff76a31f0d833052fea5f57a5e3761ba6e",
+      "size": 181430,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_097/jacket_s_097.png",
+      "bundleName": "music/jacket/jacket_s_097",
+      "sha256": "691f447e97a01d0f65ae726e6d4e0e936bee93f8fc93edd9485436058de87eb3",
+      "size": 457740,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_098/jacket_s_098.png",
+      "bundleName": "music/jacket/jacket_s_098",
+      "sha256": "f10fad2e1cc99bea62791d212b735e9016f592b1efaff2b88e71448c532ed86b",
+      "size": 570690,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_099/jacket_s_099.png",
+      "bundleName": "music/jacket/jacket_s_099",
+      "sha256": "4c1128de1e3fd9a8e043b8dbae3d03c72b55f8c9f52c2ec6fca88067d8fb8b89",
+      "size": 175772,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_100/jacket_s_100.png",
+      "bundleName": "music/jacket/jacket_s_100",
+      "sha256": "ceaaf47ed957c31de21dfd305b84c2e3ca9204ffeb6170655bb26fa144d2740d",
+      "size": 356489,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_101/jacket_s_101.png",
+      "bundleName": "music/jacket/jacket_s_101",
+      "sha256": "9747faf2660dc680e4a9541005a4872be0aee855bc280551c825b0cbee23aec0",
+      "size": 760677,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_102/jacket_s_102.png",
+      "bundleName": "music/jacket/jacket_s_102",
+      "sha256": "b8f6ad829437af21f24847084f62d81ba0a711973210d19fcc872522c5c97942",
+      "size": 706914,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_103/jacket_s_103.png",
+      "bundleName": "music/jacket/jacket_s_103",
+      "sha256": "761964f3bbb1dc25cd09a284f34528f59ecf40d1546c209f6c1180bae568c096",
+      "size": 382417,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_104/jacket_s_104.png",
+      "bundleName": "music/jacket/jacket_s_104",
+      "sha256": "f769265abb3a6a6c97a8d0656441b8c9a8ce42e4c7286a4be985d498e1dfafb2",
+      "size": 853031,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_105/jacket_s_105.png",
+      "bundleName": "music/jacket/jacket_s_105",
+      "sha256": "7bca8907ad853911d9a4855d7c0c5effd30a439db31d89e0dafff1fb85aa36cc",
+      "size": 443120,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_106/jacket_s_106.png",
+      "bundleName": "music/jacket/jacket_s_106",
+      "sha256": "002c1eaa9f335f7b7d195d8636e899225543dc8a38e4cce93a5bc194e8f61a04",
+      "size": 718902,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_107/jacket_s_107.png",
+      "bundleName": "music/jacket/jacket_s_107",
+      "sha256": "ff8d42f73b48129d7a39d4fe5cb225069015a1fe6769cea74b5449086928e7f5",
+      "size": 464153,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_108/jacket_s_108.png",
+      "bundleName": "music/jacket/jacket_s_108",
+      "sha256": "e46f21176a02fc2ded976b428fbe0f7311f2bb812560bb239990dec21392dad5",
+      "size": 564190,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_109/jacket_s_109.png",
+      "bundleName": "music/jacket/jacket_s_109",
+      "sha256": "48a4e469d5aacda8987a3705486cfc731b4da09fdbe0537889fe520b7f5aa3f3",
+      "size": 506636,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_110/jacket_s_110.png",
+      "bundleName": "music/jacket/jacket_s_110",
+      "sha256": "d81dfe3a55c8a3b991fa15b0a04d72d469c10202a40df7d8743afe227f90ede0",
+      "size": 899588,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_111/jacket_s_111.png",
+      "bundleName": "music/jacket/jacket_s_111",
+      "sha256": "573574ee496f2ddfe1796be2047564f0cdbdf85c18c35938447f8d74fa485b27",
+      "size": 106720,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_112/jacket_s_112.png",
+      "bundleName": "music/jacket/jacket_s_112",
+      "sha256": "dd4b3b81b1654744be1ae4ac46f1033b6d97902e7e6f96e49a459e0d15138917",
+      "size": 371286,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_113/jacket_s_113.png",
+      "bundleName": "music/jacket/jacket_s_113",
+      "sha256": "bc3176a7ca491d2274f8fc4e82a467716753b9bcb6e885bf31723fccaa369dfe",
+      "size": 71527,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_114/jacket_s_114.png",
+      "bundleName": "music/jacket/jacket_s_114",
+      "sha256": "cc66efcecd01a90d13f75502014b2c357f075333fe0830436058e7af35567240",
+      "size": 42166,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_115/jacket_s_115.png",
+      "bundleName": "music/jacket/jacket_s_115",
+      "sha256": "c258e305d32b0983cb5593840ff292f533d9efbe5be269ea5c8e8243969db93e",
+      "size": 90425,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_116/jacket_s_116.png",
+      "bundleName": "music/jacket/jacket_s_116",
+      "sha256": "3e87556908a6304d3e1aa759e67bc0c425d8abfc8988cfe8f2571b6886ca01a6",
+      "size": 494888,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_117/jacket_s_117.png",
+      "bundleName": "music/jacket/jacket_s_117",
+      "sha256": "cbf28417137e1726fd7e82d532dd88439f8687e5b60f6448c3f7460e45464fd7",
+      "size": 361859,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_118/jacket_s_118.png",
+      "bundleName": "music/jacket/jacket_s_118",
+      "sha256": "9834e2a134a4b3ed26697cd3451790a532cb59b968d894a663844bf1e237f2fe",
+      "size": 174277,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_119/jacket_s_119.png",
+      "bundleName": "music/jacket/jacket_s_119",
+      "sha256": "3920494b9362045cda7be76a1fb77255962563616524c5a84c0b77fd9f3c685d",
+      "size": 21932,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_120/jacket_s_120.png",
+      "bundleName": "music/jacket/jacket_s_120",
+      "sha256": "2499e8d28d196ff76face63b78f598ac36fd24059c945ed39e03c4c8d11bef8b",
+      "size": 242038,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_121/jacket_s_121.png",
+      "bundleName": "music/jacket/jacket_s_121",
+      "sha256": "061780ef05864c672a8ba35f2e99b01d8383995ced4ba5ae5b9f4bc75bd7ec47",
+      "size": 767351,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_122/jacket_s_122.png",
+      "bundleName": "music/jacket/jacket_s_122",
+      "sha256": "8e6df7dee42291c9533bba595b4734aaf87a984870465cb0113f33210310877e",
+      "size": 428910,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_123/jacket_s_123.png",
+      "bundleName": "music/jacket/jacket_s_123",
+      "sha256": "22d471f50e77ccd317593b44f02aa631b33435ecd805f6a050a0bb8901a2ec9c",
+      "size": 900692,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_124/jacket_s_124.png",
+      "bundleName": "music/jacket/jacket_s_124",
+      "sha256": "5d375b0c19950127bf05ee95ad2866ca5868953e5c69bed3881ed1181ae23b1e",
+      "size": 535438,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_125/jacket_s_125.png",
+      "bundleName": "music/jacket/jacket_s_125",
+      "sha256": "4cb322f81c10a0bcb457131e37597d6681a8f1c56cfa9363a0aa47890a1a708d",
+      "size": 844949,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_126/jacket_s_126.png",
+      "bundleName": "music/jacket/jacket_s_126",
+      "sha256": "857d30c1f40ca6e1f3e1d58c742bd71a70c040cd32a710a2851d9695d28032d1",
+      "size": 353719,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_127/jacket_s_127.png",
+      "bundleName": "music/jacket/jacket_s_127",
+      "sha256": "a1f6e48f377a20930442188fcc82613e4fb01e3a93b1ab6822386970c490e45f",
+      "size": 558887,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_128/jacket_s_128.png",
+      "bundleName": "music/jacket/jacket_s_128",
+      "sha256": "72ff4a4be3dd0c2073cfaa38a1e72cfa83ba290dca3f6a829ac8ed01c60a81f0",
+      "size": 856069,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_129/jacket_s_129.png",
+      "bundleName": "music/jacket/jacket_s_129",
+      "sha256": "89a2382ea6d77b270292c0ff170c29c6228d582a7177824d80dd36334ad42892",
+      "size": 824471,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_130/jacket_s_130.png",
+      "bundleName": "music/jacket/jacket_s_130",
+      "sha256": "30417062de410e3999c74cf8a153c1ef5a69d156489da9021b71906e252f121f",
+      "size": 258276,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_131/jacket_s_131.png",
+      "bundleName": "music/jacket/jacket_s_131",
+      "sha256": "a333a8d111d0e39360fee4acb41d4a4afe6d6b35a40140cbe65d627c1c7dc331",
+      "size": 814576,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_132/jacket_s_132.png",
+      "bundleName": "music/jacket/jacket_s_132",
+      "sha256": "c803ef3af9ce7e370563593f198c74e6ad190070ae63ceca28c6069cb3b9bcd2",
+      "size": 602809,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_133/jacket_s_133.png",
+      "bundleName": "music/jacket/jacket_s_133",
+      "sha256": "044eea479db338dbb406bfae183ba0618e3d929b49af817d3e2f2bfaa2862d04",
+      "size": 447848,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_134/jacket_s_134.png",
+      "bundleName": "music/jacket/jacket_s_134",
+      "sha256": "24b0edb62677f790adfce4b45654ab12c0706547983ca087a890f7fdf253b3ec",
+      "size": 622473,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_135/jacket_s_135.png",
+      "bundleName": "music/jacket/jacket_s_135",
+      "sha256": "304fe17ad31c8c6c0cd95327cc25139c92391213976dcab7e71894ced7911e24",
+      "size": 636360,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_136/jacket_s_136.png",
+      "bundleName": "music/jacket/jacket_s_136",
+      "sha256": "f1e04c02dc54c57c4e87ed3147a76047f2aa71ebf25acb0ca53a25feb15184c2",
+      "size": 449315,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_137/jacket_s_137.png",
+      "bundleName": "music/jacket/jacket_s_137",
+      "sha256": "99a835f89aa588a958d949b8e5a906c6489e481f76deddeca0242b1a20c09a5d",
+      "size": 761966,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_138/jacket_s_138_es_collab.png",
+      "bundleName": "music/jacket/jacket_s_138",
+      "sha256": "45869c654ac4728132757fe5fd1a05da2dc3d5f109fa3d583b4f8baed1dace4f",
+      "size": 917024,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_138/jacket_s_138.png",
+      "bundleName": "music/jacket/jacket_s_138",
+      "sha256": "e59cde0e233e6da9a6d74f46c5c054f6bef17baf9de205302bab1f0919929df4",
+      "size": 658405,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_139/jacket_s_139.png",
+      "bundleName": "music/jacket/jacket_s_139",
+      "sha256": "19566f8a090826d585c3ac1726a556ab8847493ef089a77d4dd4d8781c7810ea",
+      "size": 179390,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_140/jacket_s_140.png",
+      "bundleName": "music/jacket/jacket_s_140",
+      "sha256": "fe66c5494cc270252c610cf8e8e72eb5cf5409ae9e34deced91a0270b9406c78",
+      "size": 416459,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_141/jacket_s_141.png",
+      "bundleName": "music/jacket/jacket_s_141",
+      "sha256": "4cdb74dd873b0bcfe0dd23abed7bc4754e62e91cb838a63bccb814386a32f8e0",
+      "size": 475261,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_141/jacket_s_141_cinema_01.png",
+      "bundleName": "music/jacket/jacket_s_141",
+      "sha256": "1197a7f21d7bc5ad33edca911b9bcd10f90679fd75aa36f973275531303a4329",
+      "size": 870386,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_142/jacket_s_142.png",
+      "bundleName": "music/jacket/jacket_s_142",
+      "sha256": "ffe141ea596708102716ad75cb1fd9c7c5c70852e454afae70baf6a5675ec327",
+      "size": 810638,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_143/jacket_s_143.png",
+      "bundleName": "music/jacket/jacket_s_143",
+      "sha256": "437f03a1982df51bbfcc516f8ec47ee026e47e382f4fbb16841e6e6ed3df9d1c",
+      "size": 527535,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_144/jacket_s_144.png",
+      "bundleName": "music/jacket/jacket_s_144",
+      "sha256": "24e26d14c447005eaf363ca83c7c6132db0fc0771ca7d24c7c1733526b218887",
+      "size": 913429,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_145/jacket_s_145.png",
+      "bundleName": "music/jacket/jacket_s_145",
+      "sha256": "ff05a7b615fa95cfb576d93be4d344bd02f7d79cfa110a330cc94ea60a618c7e",
+      "size": 752433,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_146/jacket_s_146.png",
+      "bundleName": "music/jacket/jacket_s_146",
+      "sha256": "751540c890d457014e5b2228d3fb2edfeb784015c4718b821757869931f76831",
+      "size": 495687,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_147/jacket_s_147.png",
+      "bundleName": "music/jacket/jacket_s_147",
+      "sha256": "3400f3b0ca22517a20f75b6d1598c8e0c7034ed34079050cfbe2e23564e20639",
+      "size": 821942,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_148/jacket_s_148.png",
+      "bundleName": "music/jacket/jacket_s_148",
+      "sha256": "f39a3333fb338f4ed4fd40e09ef67a813254b44f472232e7bd9653b917b9c349",
+      "size": 760389,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_149/jacket_s_149.png",
+      "bundleName": "music/jacket/jacket_s_149",
+      "sha256": "7985af9f263bf2b6bfa29e3b830bee33359563374a3a297e9f5784c670775b3f",
+      "size": 605172,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_150/jacket_s_150.png",
+      "bundleName": "music/jacket/jacket_s_150",
+      "sha256": "98c0016f19422af7f08e4d9767e34bc6d4d7303d80d2f743f6e1054718981f9a",
+      "size": 1045158,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_151/jacket_s_151.png",
+      "bundleName": "music/jacket/jacket_s_151",
+      "sha256": "f73376f6f23b9ecc275decd6245ac37105d0ec127201f1ef78342bfead4247fc",
+      "size": 677446,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_152/jacket_s_152.png",
+      "bundleName": "music/jacket/jacket_s_152",
+      "sha256": "262d7b399ce751a316d9f2555d45cba8c555c86b200824195b628b206c34e87f",
+      "size": 607927,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_153/jacket_s_153.png",
+      "bundleName": "music/jacket/jacket_s_153",
+      "sha256": "8d0acb0dc482847a49e741279e3f66597414734e888cdcbfe7493b0b78be7ca8",
+      "size": 336070,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_154/jacket_s_154.png",
+      "bundleName": "music/jacket/jacket_s_154",
+      "sha256": "e406c38e1cc4bc54279ff06dbe83d8e54ecff08ab0795908e640fc05356f64dd",
+      "size": 616217,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_155/jacket_s_155.png",
+      "bundleName": "music/jacket/jacket_s_155",
+      "sha256": "6cf7047f129d748127a780f26607627c032fbcada8362d69070ed2fd9468368f",
+      "size": 152255,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_156/jacket_s_156.png",
+      "bundleName": "music/jacket/jacket_s_156",
+      "sha256": "475ebebe802e4eb4ea4aae6517f29759ad0c14587ed52bfe5df470e911ff35d7",
+      "size": 477297,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_157/jacket_s_157.png",
+      "bundleName": "music/jacket/jacket_s_157",
+      "sha256": "fe0fb9857e549df084b45bb5cbf0fd44cc98e3e84c19a9f4e8af551f5466b21a",
+      "size": 411479,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_158/jacket_s_158.png",
+      "bundleName": "music/jacket/jacket_s_158",
+      "sha256": "ef6bb1b67f2df7116a6704870812c63b42290986b197d9139bdafb61db2e5ce6",
+      "size": 271538,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_159/jacket_s_159.png",
+      "bundleName": "music/jacket/jacket_s_159",
+      "sha256": "d2fe79c73cbc154c36f12ca0eb66089055cc10287b5a89b4c2399760b400301b",
+      "size": 363100,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_160/jacket_s_160.png",
+      "bundleName": "music/jacket/jacket_s_160",
+      "sha256": "1eb20e01b6aa6d4556fce52c52fd59c12d8bf0bd4161ed49234fc77882779cf5",
+      "size": 591646,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_161/jacket_s_161.png",
+      "bundleName": "music/jacket/jacket_s_161",
+      "sha256": "09746649c2f017458e8f01c0451c8cae64688ffca3fb019ff7d4fb435089b226",
+      "size": 996132,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_162/jacket_s_162.png",
+      "bundleName": "music/jacket/jacket_s_162",
+      "sha256": "66f271da33364a3d37bf009d4b3b3aaaf92124a6b9c720ced1dc25285f03d016",
+      "size": 870678,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_163/jacket_s_163.png",
+      "bundleName": "music/jacket/jacket_s_163",
+      "sha256": "e35512fe7c7f20cd7e1a6c30119c241342a1adf6c792c81f866d5c502dd83c29",
+      "size": 428119,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_164/jacket_s_164.png",
+      "bundleName": "music/jacket/jacket_s_164",
+      "sha256": "6e21ff18a7726db6e08f4171340c0bd7cff9d833cd32fae7413bbd1b2350961f",
+      "size": 890013,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_165/jacket_s_165.png",
+      "bundleName": "music/jacket/jacket_s_165",
+      "sha256": "0a5b2296df60fa290802302c054edc1b7e7f67d2128236db8e04241223cc8410",
+      "size": 721174,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_166/jacket_s_166.png",
+      "bundleName": "music/jacket/jacket_s_166",
+      "sha256": "c8bf05e23a1ecad6add1d46ec148367ca18a1c6f762f795d5991d8fbc5149978",
+      "size": 486629,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_167/jacket_s_167.png",
+      "bundleName": "music/jacket/jacket_s_167",
+      "sha256": "17fafe40b22c21c3fbf09ab8487dae38b5b8517b66fa4a9967c4ee9db9c9da70",
+      "size": 870372,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_168/jacket_s_168.png",
+      "bundleName": "music/jacket/jacket_s_168",
+      "sha256": "54f33384badde6c0e1e03e1c41be523df8acaca04b889f41ac56c83b190068ce",
+      "size": 631183,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_169/jacket_s_169.png",
+      "bundleName": "music/jacket/jacket_s_169",
+      "sha256": "bb46a19920f32a07bc7c136324bf9198c3612b85a82f6e408c51806bfd438c52",
+      "size": 587229,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_170/jacket_s_170.png",
+      "bundleName": "music/jacket/jacket_s_170",
+      "sha256": "d10291095b1fa73a183c359ef7310d215d3892ec95bf8dbc193bc6d9b27e4823",
+      "size": 448102,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_171/jacket_s_171.png",
+      "bundleName": "music/jacket/jacket_s_171",
+      "sha256": "50a2a85637b4b24be36c7725f11263b87963ed42a6c9dff80d2950ab4a3d2614",
+      "size": 333439,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_172/jacket_s_172.png",
+      "bundleName": "music/jacket/jacket_s_172",
+      "sha256": "c66f910ca1391776a6a22619989be03f09fdcd7691994aa7acaec05fd33952bf",
+      "size": 716386,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_173/jacket_s_173.png",
+      "bundleName": "music/jacket/jacket_s_173",
+      "sha256": "4a3bba044ee2b412d57919edc9917a3e5e77db8baeb7537341e65f1d25206727",
+      "size": 650376,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_174/jacket_s_174.png",
+      "bundleName": "music/jacket/jacket_s_174",
+      "sha256": "53c0945f95ba78215275a1da178fa8bf205f32b9dd82dc4b513c6f82d5edeee3",
+      "size": 293933,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_175/jacket_s_175.png",
+      "bundleName": "music/jacket/jacket_s_175",
+      "sha256": "7cba1c8306d28dcf9a80bc1f1293dab5bf8ebc12d5afbcfe0d53bbfc96933636",
+      "size": 451744,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_176/jacket_s_176.png",
+      "bundleName": "music/jacket/jacket_s_176",
+      "sha256": "66c96be93a44811bbf76652ceffce143c712c1b2313b7562d78a3593ef46d633",
+      "size": 808545,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_177/jacket_s_177.png",
+      "bundleName": "music/jacket/jacket_s_177",
+      "sha256": "68638afec6b5b88718ae594232bc8fb4c94000242cceadc12694e3b676436b94",
+      "size": 391627,
+      "width": 739,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_178/jacket_s_178.png",
+      "bundleName": "music/jacket/jacket_s_178",
+      "sha256": "9889b3bac0bcdfced0b6dbdedfefb2bf9cba3ced78032eef64b867d99a8c0220",
+      "size": 514599,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_179/jacket_s_179.png",
+      "bundleName": "music/jacket/jacket_s_179",
+      "sha256": "ff5f87f8f2c5e720bbca95f0987b1f15d58f294d1ba68d8ba1dbb9838a53c6b7",
+      "size": 1034202,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_180/jacket_s_180.png",
+      "bundleName": "music/jacket/jacket_s_180",
+      "sha256": "d32cd02e927892f87e6a1df26ca75b33dba87773a05b46edcd1ef7d08bc41e93",
+      "size": 768829,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_181/jacket_s_181.png",
+      "bundleName": "music/jacket/jacket_s_181",
+      "sha256": "bfbc317b9226caef4d30630d17aa04a4f44b23476e8630508f02f6fd218f03d6",
+      "size": 461804,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_182/jacket_s_182.png",
+      "bundleName": "music/jacket/jacket_s_182",
+      "sha256": "136a422a3ea5ad6f644a111ba2b9bdbcedbdc08d69401216e0fc32f1794928b7",
+      "size": 456197,
+      "width": 740,
+      "height": 739
+    },
+    {
+      "path": "jacket_s_183/jacket_s_183.png",
+      "bundleName": "music/jacket/jacket_s_183",
+      "sha256": "e9dbf9f11eee36540f1f0116d47deaa01d424868b1fd961b5f464482b35f91f1",
+      "size": 674404,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_184/jacket_s_184.png",
+      "bundleName": "music/jacket/jacket_s_184",
+      "sha256": "c9aea407ae9029d4456ca810fc42c4b4c0804063c98b5ee30b3faeff39cda0bd",
+      "size": 548975,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_185/jacket_s_185.png",
+      "bundleName": "music/jacket/jacket_s_185",
+      "sha256": "b39a1a7ad9e2b88f451c3f7d6b4d98d7ca15acefcd10ca8a4fd5c5177308e584",
+      "size": 565301,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_186/jacket_s_186.png",
+      "bundleName": "music/jacket/jacket_s_186",
+      "sha256": "b3213fa10c7293d8acc965ff1b19aa88472a2e73d33646fe09e48c47a3e79f0d",
+      "size": 762403,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_187/jacket_s_187.png",
+      "bundleName": "music/jacket/jacket_s_187",
+      "sha256": "ab86d3b0f220e25863a8d5f024ce1cac6385b567f50dfe5eb15b0fb1067f3f6f",
+      "size": 254324,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_188/jacket_s_188.png",
+      "bundleName": "music/jacket/jacket_s_188",
+      "sha256": "6f00b8518c0f724350f4150aafd73ddffb4352738f49146e49c7065d7c041273",
+      "size": 591402,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_189/jacket_s_189_vs_01.png",
+      "bundleName": "music/jacket/jacket_s_189",
+      "sha256": "e5e1c282c464357795c354f1cffe87f908fab127518f2dd0fddeac79f0fc55d5",
+      "size": 275113,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_189/jacket_s_189_an_02.png",
+      "bundleName": "music/jacket/jacket_s_189",
+      "sha256": "9e5bdfcb749175a2dd1514ee99f18acd3e4fd0bc99176fce167304e6a897c7ba",
+      "size": 257646,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_189/jacket_s_189.png",
+      "bundleName": "music/jacket/jacket_s_189",
+      "sha256": "dac3e26f7e083ff4eb1400b2986783fb9089b000aeed21396f7ffa3b258932eb",
+      "size": 859402,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_190/jacket_s_190.png",
+      "bundleName": "music/jacket/jacket_s_190",
+      "sha256": "eb4519c633e0daba5c5a78463ebcea20de5cac3d594a7095860dc73f0fe4f4d7",
+      "size": 664979,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_191/jacket_s_191.png",
+      "bundleName": "music/jacket/jacket_s_191",
+      "sha256": "79ac5c90d29d846a84cbb8f6fce8a4764d5b067693e159052cb09d3437f89eb9",
+      "size": 583561,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_192/jacket_s_192.png",
+      "bundleName": "music/jacket/jacket_s_192",
+      "sha256": "9b92cdc37c88ebbdcadd0410133a1160481b0320d634a369e3affb85bfb81ff7",
+      "size": 438879,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_193/jacket_s_193.png",
+      "bundleName": "music/jacket/jacket_s_193",
+      "sha256": "d2f1b7f73c1ba3e14c8ce5e0f1997102e26a59f8954bdd128a799147978340c4",
+      "size": 455136,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_194/jacket_s_194.png",
+      "bundleName": "music/jacket/jacket_s_194",
+      "sha256": "60d27e12321e266bf8c2f0cef8a18725571a1c744af783a0199b6e9978fc313a",
+      "size": 275623,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_195/jacket_s_195.png",
+      "bundleName": "music/jacket/jacket_s_195",
+      "sha256": "3969698818d6a6e91452dcb954bb302279ced52baf4a6a3b1855447ed091a166",
+      "size": 676922,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_196/jacket_s_196.png",
+      "bundleName": "music/jacket/jacket_s_196",
+      "sha256": "ff7c0122149795656760256feb9654e2e40b4fb1ff2d39730dd6f7d1fe42c943",
+      "size": 362589,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_197/jacket_s_197.png",
+      "bundleName": "music/jacket/jacket_s_197",
+      "sha256": "d3bc38b672d7ce6742dba309d71f9688b2cb064430858753c935b615a94ac79a",
+      "size": 621968,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_198/jacket_s_198.png",
+      "bundleName": "music/jacket/jacket_s_198",
+      "sha256": "ed23e8217660e28379e797523eb60634e3112ac0dc89b4ed23643d9ea370d603",
+      "size": 362882,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_199/jacket_s_199.png",
+      "bundleName": "music/jacket/jacket_s_199",
+      "sha256": "b8351b67383d66d5afa92c234af68c69d1e9f990916b3343807e70f4de462a0b",
+      "size": 692456,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_200/jacket_s_200.png",
+      "bundleName": "music/jacket/jacket_s_200",
+      "sha256": "3d31f4ae7e0e0b1352c5d94ec622666eca54825b6ae6dd38d32242b081c569b1",
+      "size": 769181,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_201/jacket_s_201.png",
+      "bundleName": "music/jacket/jacket_s_201",
+      "sha256": "f5c912e31376303b337f20a1a75afa9ea32e00794f2c6563ad7fa342807bf379",
+      "size": 799738,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_202/jacket_s_202.png",
+      "bundleName": "music/jacket/jacket_s_202",
+      "sha256": "03c97f27ca56b56392d394a1ddfdd55016c8c1e26abd7ade326e47a4c38eeb73",
+      "size": 580370,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_203/jacket_s_203.png",
+      "bundleName": "music/jacket/jacket_s_203",
+      "sha256": "421cd281140d3112ab9368346d6d7340666216c2cfec0aea5410e0f4faa4bc92",
+      "size": 783157,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_204/jacket_s_204.png",
+      "bundleName": "music/jacket/jacket_s_204",
+      "sha256": "349196dc8b21753e208efdd7ce76d9e03be4da749fb6f3dc0661b18b9eae5526",
+      "size": 325410,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_205/jacket_s_205.png",
+      "bundleName": "music/jacket/jacket_s_205",
+      "sha256": "2392593b9694b3b2179fb36c78a7397b06ab0891f721331b13d7a7ce0b918399",
+      "size": 778910,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_206/jacket_s_206.png",
+      "bundleName": "music/jacket/jacket_s_206",
+      "sha256": "012f509d7e5eb39e7c672434c359e5e67ced579eb860d9865a820d3ef0f05f24",
+      "size": 803843,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_207/jacket_s_207.png",
+      "bundleName": "music/jacket/jacket_s_207",
+      "sha256": "590cb57210129b3144a3e153b16146be7c8f1cf6abd289f0914a587488970421",
+      "size": 469119,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_208/jacket_s_208.png",
+      "bundleName": "music/jacket/jacket_s_208",
+      "sha256": "b70442ff182352062d9b71fb55935f552ac6cf11fe598ea8ce3921a90c14bbbf",
+      "size": 614041,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_209/jacket_s_209.png",
+      "bundleName": "music/jacket/jacket_s_209",
+      "sha256": "2cbdb936ac0b91ce47e226fd656bcb13df09b95d4620de907fe1a7ac40ba3d23",
+      "size": 594082,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_210/jacket_s_210_vs_01.png",
+      "bundleName": "music/jacket/jacket_s_210",
+      "sha256": "12e27a983647b277056071a06e382411a8969c9a761807f7095e4adaec27708c",
+      "size": 520676,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_210/jacket_s_210.png",
+      "bundleName": "music/jacket/jacket_s_210",
+      "sha256": "a3ac7d35cb71b44568ab2b236aabdde99ba725797d423a3c4ebc49a9b719f56c",
+      "size": 565712,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_211/jacket_s_211.png",
+      "bundleName": "music/jacket/jacket_s_211",
+      "sha256": "7c93bedfadffc7738ec4107edfe297d3a27b6c619bea41e36af10b69cf5ae71f",
+      "size": 653341,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_212/jacket_s_212.png",
+      "bundleName": "music/jacket/jacket_s_212",
+      "sha256": "286012579ae85172fea25aab4357e5c3fda9a492de9f9379d0a901c06ac281d7",
+      "size": 311427,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_213/jacket_s_213.png",
+      "bundleName": "music/jacket/jacket_s_213",
+      "sha256": "da5de544a38cd8be29bc36202855322ab59d9a500087da3474d6fab33b5dd474",
+      "size": 738647,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_214/jacket_s_214.png",
+      "bundleName": "music/jacket/jacket_s_214",
+      "sha256": "ad7ae09967be8db34ba9f51ed43d474eb6841ff4e64dbf058c7622de28c2bd9b",
+      "size": 233240,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_215/jacket_s_215.png",
+      "bundleName": "music/jacket/jacket_s_215",
+      "sha256": "c3279f4735776170ae538a1d42ce6445267118b60db0743236257623cfc4b04d",
+      "size": 689213,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_216/jacket_s_216.png",
+      "bundleName": "music/jacket/jacket_s_216",
+      "sha256": "5f5de3e9620427d829c12c496fbfda8b578e131cd022f093853fcd63ce11010d",
+      "size": 948621,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_217/jacket_s_217.png",
+      "bundleName": "music/jacket/jacket_s_217",
+      "sha256": "41c2aedfd1e047e424e6e9f797bae88679b30b9e784b4aaee495af09d1142113",
+      "size": 1157594,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_218/jacket_s_218.png",
+      "bundleName": "music/jacket/jacket_s_218",
+      "sha256": "e96f2eaee73ca4247e14f7321f1e1e0d7b1b6a52ad46c9568b5f9b50627fb5fc",
+      "size": 802385,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_219/jacket_s_219.png",
+      "bundleName": "music/jacket/jacket_s_219",
+      "sha256": "22f8ef928b06fa0ed87682d043534a06b218502a96f1fbebce2c4551f040c9ee",
+      "size": 558315,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_220/jacket_s_220.png",
+      "bundleName": "music/jacket/jacket_s_220",
+      "sha256": "465a19a98fd44747eb058cf108d4fd42431bd9fa8ad130ffac3c4d473f0f0059",
+      "size": 520020,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_221/jacket_s_221.png",
+      "bundleName": "music/jacket/jacket_s_221",
+      "sha256": "98b4627418b9e6760b0f8fefdbf6fa05547e4c605d2b3a8dca54ee46ffa46c2c",
+      "size": 1062781,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_222/jacket_s_222.png",
+      "bundleName": "music/jacket/jacket_s_222",
+      "sha256": "41fea5d8385c8aff2f5a812157b1c244dd74e546046bb9104a141e6689b29d50",
+      "size": 818082,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_223/jacket_s_223.png",
+      "bundleName": "music/jacket/jacket_s_223",
+      "sha256": "786df32b34c3edeb54b6c55f62f0333d1299892685e8bce368043c664f179069",
+      "size": 1132731,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_224/jacket_s_224.png",
+      "bundleName": "music/jacket/jacket_s_224",
+      "sha256": "9ceef15acf2ec006a583e6e7dc478861826dce5872b962c0caae959605fb1f66",
+      "size": 425763,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_225/jacket_s_225.png",
+      "bundleName": "music/jacket/jacket_s_225",
+      "sha256": "99a8e745692d9363b2700bfb7839d5b09e8bcf5c6025e9db7d0272f5c0049eb2",
+      "size": 456539,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_226/jacket_s_226.png",
+      "bundleName": "music/jacket/jacket_s_226",
+      "sha256": "960b93e984df76897b618d57f1477a017ef1e18cbe53a3ec7e870e470308ca3e",
+      "size": 471341,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_227/jacket_s_227.png",
+      "bundleName": "music/jacket/jacket_s_227",
+      "sha256": "e69822e053e519d5e7d6c2c2a6059ceaf6627a4d2d2f0928bc6fc1d1c2718a79",
+      "size": 607793,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_228/jacket_s_228.png",
+      "bundleName": "music/jacket/jacket_s_228",
+      "sha256": "0ee4f5e5c99805e9c88bd996ef3ed54c8443d78c68bb44acf600b5a886fb308a",
+      "size": 399592,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_229/jacket_s_229.png",
+      "bundleName": "music/jacket/jacket_s_229",
+      "sha256": "5cea08f493c9ecf6b4b7d23437bb0cad50bb19f6b9ed213bb8be19fe0c1b1699",
+      "size": 636587,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_230/jacket_s_230.png",
+      "bundleName": "music/jacket/jacket_s_230",
+      "sha256": "108ef0fb50054f12129cb481540780064b13c88f42fbc13205be797a540906fe",
+      "size": 518940,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_231/jacket_s_231.png",
+      "bundleName": "music/jacket/jacket_s_231",
+      "sha256": "3aa461de8ee2c4816728bac74d13c8959c629618c3374dc55797422ebea7cbe3",
+      "size": 387516,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_232/jacket_s_232.png",
+      "bundleName": "music/jacket/jacket_s_232",
+      "sha256": "c540328810c05a5b53ef9571aa73a82bf65939098e125c3bfa028c585b91becd",
+      "size": 641301,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_233/jacket_s_233.png",
+      "bundleName": "music/jacket/jacket_s_233",
+      "sha256": "0173210db874fe0a26fe9f759e5763c41d9136bb245d059aecae21880e107dc8",
+      "size": 252487,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_234/jacket_s_234.png",
+      "bundleName": "music/jacket/jacket_s_234",
+      "sha256": "83d82600ff9f44311952b703688ed61eb6e0b250071d60ec6c537c83701e1042",
+      "size": 718197,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_235/jacket_s_235.png",
+      "bundleName": "music/jacket/jacket_s_235",
+      "sha256": "dfbd6303379769f8dbf8ca5961a66ce758773c8502a48b4539988f032a6845e4",
+      "size": 732532,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_236/jacket_s_236.png",
+      "bundleName": "music/jacket/jacket_s_236",
+      "sha256": "2e433f226323b0c668cac64ecfb1452aa7e0c51ccaab37506782061629686acd",
+      "size": 724803,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_237/jacket_s_237.png",
+      "bundleName": "music/jacket/jacket_s_237",
+      "sha256": "6daa4c11462830226b6a929413b678453e5e45272265b26f93aaaf46c00a7fec",
+      "size": 387205,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_238/jacket_s_238.png",
+      "bundleName": "music/jacket/jacket_s_238",
+      "sha256": "8ebbfa15b676a996941f914630d43086698eaa2745d83c7a45102ac078289073",
+      "size": 700364,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_239/jacket_s_239.png",
+      "bundleName": "music/jacket/jacket_s_239",
+      "sha256": "76ce01c5067962006bc8da286e6f033371f570eaef72564e5224d1f6a673c5b8",
+      "size": 561635,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_240/jacket_s_240.png",
+      "bundleName": "music/jacket/jacket_s_240",
+      "sha256": "1e4c28ae59b841782cf4bd897fd83e0f48ec9fa58617a4b19d0b47a774ecdfd8",
+      "size": 168557,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_242/jacket_s_242.png",
+      "bundleName": "music/jacket/jacket_s_242",
+      "sha256": "97d76e24587f9ed0031259c4444735d5d004822bd94951392423fe817b186fb9",
+      "size": 227800,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_243/jacket_s_243.png",
+      "bundleName": "music/jacket/jacket_s_243",
+      "sha256": "9fc5949b8c173b8e71036c88588c5b308734ee2c3b06cbfcfc17068523de8d74",
+      "size": 219871,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_244/jacket_s_244.png",
+      "bundleName": "music/jacket/jacket_s_244",
+      "sha256": "e070cbc99d4fb9ebd15a901a334343e687344b98c26624ae74e2db6f783bc413",
+      "size": 440952,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_245/jacket_s_245.png",
+      "bundleName": "music/jacket/jacket_s_245",
+      "sha256": "a6f1840c13c08fbc415f7206cd01caa4cbaf3b4fff6e8135fd7526a521c4ce69",
+      "size": 552636,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_246/jacket_s_246.png",
+      "bundleName": "music/jacket/jacket_s_246",
+      "sha256": "c114cd3ddce97e30ea2cd219a437ce22e67961434e87dbd0047bbb7d643fdce8",
+      "size": 140292,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_247/jacket_s_247.png",
+      "bundleName": "music/jacket/jacket_s_247",
+      "sha256": "cd9c033edfcb97e8ea3929774b5fca754323d53c55b7250e264010363dbd7db5",
+      "size": 543352,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_248/jacket_s_248.png",
+      "bundleName": "music/jacket/jacket_s_248",
+      "sha256": "74c72e516ba2957295f46af6c7a4b676ab20b3b284e979458ba5905637fe90aa",
+      "size": 744759,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_249/jacket_s_249.png",
+      "bundleName": "music/jacket/jacket_s_249",
+      "sha256": "b00720d120359cb617e9c84105fd4b9e581fa0c1824794773e76eec1a8a68e1b",
+      "size": 725163,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_250/jacket_s_250.png",
+      "bundleName": "music/jacket/jacket_s_250",
+      "sha256": "3924b468483e748ca8a7a27647be2ded8b2fc2d241a3c41eea3e771bb9fecb21",
+      "size": 658437,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_251/jacket_s_251.png",
+      "bundleName": "music/jacket/jacket_s_251",
+      "sha256": "0481b5c4a0425fdb95f6aef6e9600cbc8bbfb5a10783ecdf74b75203d39bfe44",
+      "size": 1272054,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_252/jacket_s_252.png",
+      "bundleName": "music/jacket/jacket_s_252",
+      "sha256": "9cf6949f58ce1f94df762a249b3f0504e7507e91eaf73071a335fff3b0c6d958",
+      "size": 378874,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_253/jacket_s_253.png",
+      "bundleName": "music/jacket/jacket_s_253",
+      "sha256": "0a2b6dc134050b20e8fe402aa3cd781c47cb83ea7accc9b3d1dfb99310bfd786",
+      "size": 759298,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_254/jacket_s_254.png",
+      "bundleName": "music/jacket/jacket_s_254",
+      "sha256": "90e4ab5f0a7db42236a565cdbba808bec31c3e80f298fcf907b9abf53d406fe3",
+      "size": 807998,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_255/jacket_s_255.png",
+      "bundleName": "music/jacket/jacket_s_255",
+      "sha256": "2ce52aa8e1b4117f04f4985c4f431b36423ffdecd4d31e8668ce78a947aacc32",
+      "size": 234466,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_256/jacket_s_256.png",
+      "bundleName": "music/jacket/jacket_s_256",
+      "sha256": "6e7e86cc66517d3a1777b3cd65f5b8f41ec62523fecabac63f6d676a0d8d3d1a",
+      "size": 156517,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_257/jacket_s_257.png",
+      "bundleName": "music/jacket/jacket_s_257",
+      "sha256": "47310b81b25b039b6be36bfae7a4a2407983da814e719be096d14100beaee5a3",
+      "size": 367037,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_258/jacket_s_258.png",
+      "bundleName": "music/jacket/jacket_s_258",
+      "sha256": "bd04dd7be14209f6c1493491bd30e433549bdb488f64b463be0ff2c6ed916f78",
+      "size": 980717,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_259/jacket_s_259.png",
+      "bundleName": "music/jacket/jacket_s_259",
+      "sha256": "d2dba19b7b1df92521edd57c45676d47c1a86944ac9232cf70669623f5fe01a7",
+      "size": 750115,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_260/jacket_s_260.png",
+      "bundleName": "music/jacket/jacket_s_260",
+      "sha256": "00333b9b58a905cd7f3038e25a0a04c4971a17a094f527efedd07e17f636b3b0",
+      "size": 800605,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_261/jacket_s_261.png",
+      "bundleName": "music/jacket/jacket_s_261",
+      "sha256": "5841a90bcf8f09eab08f84eeae64d2bc7c5961489a2e2d7887a3e728f01c3bc0",
+      "size": 819785,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_262/jacket_s_262.png",
+      "bundleName": "music/jacket/jacket_s_262",
+      "sha256": "533ce0927118e1523af4dfe661f445e94853edd0607ae975c12b7d9c9a4e6ddf",
+      "size": 794043,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_263/jacket_s_263.png",
+      "bundleName": "music/jacket/jacket_s_263",
+      "sha256": "dbc28c1887853bac9f45f7df91a7e292312facfd1e02c74d0bc6a787a13f3792",
+      "size": 502004,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_264/jacket_s_264.png",
+      "bundleName": "music/jacket/jacket_s_264",
+      "sha256": "bba5cd9185d27431675a235e58d7087f6c7bba0a3cf62ed36fb262ef8973826c",
+      "size": 460069,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_265/jacket_s_265.png",
+      "bundleName": "music/jacket/jacket_s_265",
+      "sha256": "bcac3472f2b2b272cde905f5e4444bd0eb9f4132419b7508843e87af11819058",
+      "size": 549947,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_266/jacket_s_266.png",
+      "bundleName": "music/jacket/jacket_s_266",
+      "sha256": "fc36b36630c3edc811496697599be58a6588883933386afe55a5c03c513a86b3",
+      "size": 62697,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_267/jacket_s_267.png",
+      "bundleName": "music/jacket/jacket_s_267",
+      "sha256": "aed04663a6793140fd2dc199cfb2782cc2688c3bc823618e2844fc8c3bd2ea0b",
+      "size": 578044,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_268/jacket_s_268.png",
+      "bundleName": "music/jacket/jacket_s_268",
+      "sha256": "4cd222bc729a57023923248bbb3e703fc692340ca3a02d871bd4090f3d62bd1b",
+      "size": 499933,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_269/jacket_s_269.png",
+      "bundleName": "music/jacket/jacket_s_269",
+      "sha256": "fb95a9e5f1d2110582b5c74ff101c50fd425f5df3188380e60003ab959cad30d",
+      "size": 896610,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_270/jacket_s_270.png",
+      "bundleName": "music/jacket/jacket_s_270",
+      "sha256": "7d9f3bd28af6c160df933f3ec7d8c58436e224b58b4fc3eda4a8ce7da41ae747",
+      "size": 674878,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_271/jacket_s_271.png",
+      "bundleName": "music/jacket/jacket_s_271",
+      "sha256": "b372ac8f4d8e258f6baad3211f539407e824da25e30bb7b166f25fe31c8d661b",
+      "size": 588559,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_272/jacket_s_272.png",
+      "bundleName": "music/jacket/jacket_s_272",
+      "sha256": "4585fc325a46bc40a4be76e74c8392d42a579e2ed89590e6709cfafb213fef0c",
+      "size": 920469,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_273/jacket_s_273.png",
+      "bundleName": "music/jacket/jacket_s_273",
+      "sha256": "d7ea9e5971ca37b9ab7a307cfb173d10233029e72ac6f1c6c1393c00685f993c",
+      "size": 778049,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_274/jacket_s_274.png",
+      "bundleName": "music/jacket/jacket_s_274",
+      "sha256": "702c385c61be0a3390dc61295f005fafa986557b76aff7ab84a9418999be1dc9",
+      "size": 585737,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_275/jacket_s_275.png",
+      "bundleName": "music/jacket/jacket_s_275",
+      "sha256": "8beb198372f273147be69f374740cc5aabfa4b0d7287abfa6ea0f099e2898ca8",
+      "size": 820335,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_276/jacket_s_276.png",
+      "bundleName": "music/jacket/jacket_s_276",
+      "sha256": "f580a9e2084930bcd77dc3e37a4da77c0dfd1c59d07511f64b6831b63dc9a1fd",
+      "size": 910571,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_277/jacket_s_277.png",
+      "bundleName": "music/jacket/jacket_s_277",
+      "sha256": "d45462e43d376e8a77c16e57079a9bb12d040168efb1326fdd3d037a638a2c98",
+      "size": 758226,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_278/jacket_s_278.png",
+      "bundleName": "music/jacket/jacket_s_278",
+      "sha256": "1a04f9e0acddc71817b415d52f8ca42ec760f4303c8ceae5faae5b6689175d17",
+      "size": 866757,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_279/jacket_s_279.png",
+      "bundleName": "music/jacket/jacket_s_279",
+      "sha256": "5053216db3ebc6c393aba3067f6edf8d79cbb26fb49605615136ff99da2d60df",
+      "size": 652684,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_280/jacket_s_280.png",
+      "bundleName": "music/jacket/jacket_s_280",
+      "sha256": "10dfd3ca566d9e80e3ec69bbbdefcc8326311a37ea6d2c8783812947955c8046",
+      "size": 359457,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_281/jacket_s_281.png",
+      "bundleName": "music/jacket/jacket_s_281",
+      "sha256": "c1acf9d751d1f1549bf191721cbe2025fa8d8fd5aadfc1f7279a68e65db41fa6",
+      "size": 553354,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_282/jacket_s_282.png",
+      "bundleName": "music/jacket/jacket_s_282",
+      "sha256": "08003c34606096e04e7f2fcb16df8bff9d1cf412dcb5f665dddb1dfe605184dc",
+      "size": 574510,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_283/jacket_s_283.png",
+      "bundleName": "music/jacket/jacket_s_283",
+      "sha256": "65e736ba5661269af31a2fff1521843a555a22caadd4b76c4be0ade8fa4de4e7",
+      "size": 506020,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_284/jacket_s_284.png",
+      "bundleName": "music/jacket/jacket_s_284",
+      "sha256": "6e1d5eaabe46deeea19d4ee285c9af66b47e55c4739cfc281dc7dd8b844f1cc4",
+      "size": 735487,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_285/jacket_s_285.png",
+      "bundleName": "music/jacket/jacket_s_285",
+      "sha256": "a74f64e93d97f12096a050ba6dd6117e0978f7543f57e0ef2beceab659a1c86c",
+      "size": 871639,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_286/jacket_s_286.png",
+      "bundleName": "music/jacket/jacket_s_286",
+      "sha256": "55e5a9838499cd8baaf43ef7d7392af18403691b33b670925bd29439514c1c8d",
+      "size": 591324,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_287/jacket_s_287.png",
+      "bundleName": "music/jacket/jacket_s_287",
+      "sha256": "7d5af183d9e5e80e20224f827041f0ba23afcc213c737483c90208f2e97f61f6",
+      "size": 219712,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_288/jacket_s_288.png",
+      "bundleName": "music/jacket/jacket_s_288",
+      "sha256": "225ec4e265b2872470e517681fdb08722cb5a37f97a5cd03009007522b1626a9",
+      "size": 23957,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_289/jacket_s_289.png",
+      "bundleName": "music/jacket/jacket_s_289",
+      "sha256": "04b034326a3555204b76aadeb2428cacde0c33808c3fd84806691f4de55de273",
+      "size": 711162,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_291/jacket_s_291.png",
+      "bundleName": "music/jacket/jacket_s_291",
+      "sha256": "d4895e4b285f29727c5abbd79febd43bf639b733b7e21eea1bc03f3206bdaf94",
+      "size": 883267,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_292/jacket_s_292.png",
+      "bundleName": "music/jacket/jacket_s_292",
+      "sha256": "132106589210577e6600af21d70adfbcf2443b7d89142e214058e3da39b590c0",
+      "size": 716276,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_293/jacket_s_293.png",
+      "bundleName": "music/jacket/jacket_s_293",
+      "sha256": "d42a298a847899e8e75c7fffde322f47a6dbda22cf0183abd7e98bc7da6bdade",
+      "size": 617646,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_294/jacket_s_294.png",
+      "bundleName": "music/jacket/jacket_s_294",
+      "sha256": "87292d90f48f3dec3e16e498c874449769c9732496a92d405ea71ed0c79ae332",
+      "size": 410211,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_295/jacket_s_295.png",
+      "bundleName": "music/jacket/jacket_s_295",
+      "sha256": "f12b3043b71f9fb84e7da00929f1613fa57df290d2ca787e4f397b29b4640695",
+      "size": 133849,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_296/jacket_s_296.png",
+      "bundleName": "music/jacket/jacket_s_296",
+      "sha256": "64f5865587858330aca2a5f2a9fa90528d3e3ba5da15d4d2ba41a74657672266",
+      "size": 704467,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_297/jacket_s_297.png",
+      "bundleName": "music/jacket/jacket_s_297",
+      "sha256": "d372eeb34d6de24d416756ad377d808ec2341c6a40168e09d1561b501ce73030",
+      "size": 179209,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_298/jacket_s_298.png",
+      "bundleName": "music/jacket/jacket_s_298",
+      "sha256": "a7d1f1983d39e93092dda70ecafeb12ecb3f9684266fd59d771dc1a13824d6e7",
+      "size": 846790,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_299/jacket_s_299.png",
+      "bundleName": "music/jacket/jacket_s_299",
+      "sha256": "31ebd905cf2dcb52900e41366fa6d88ebb41340f1a883ef21f2aed3b9a29cc2c",
+      "size": 576321,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_300/jacket_s_300.png",
+      "bundleName": "music/jacket/jacket_s_300",
+      "sha256": "f8eb94c1fed17aa1f235c10ca61436bc320f25ca6bf709bd12f05db112974cc9",
+      "size": 347336,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_301/jacket_s_301.png",
+      "bundleName": "music/jacket/jacket_s_301",
+      "sha256": "715f5b50d41424fb940e6844f693b8f555cb8a6f13fdc5b3f5a9ebf29617cbd8",
+      "size": 889952,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_302/jacket_s_302.png",
+      "bundleName": "music/jacket/jacket_s_302",
+      "sha256": "8ce3befc908805364259647b927da371b4b8dffbb58c03acc53a8ca1a5265140",
+      "size": 450575,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_303/jacket_s_303.png",
+      "bundleName": "music/jacket/jacket_s_303",
+      "sha256": "b55f653c08ac4acfbc961be936b34f503df757a137fa8bf5328951a2c1c4bcfd",
+      "size": 586162,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_304/jacket_s_304.png",
+      "bundleName": "music/jacket/jacket_s_304",
+      "sha256": "87b234034d69497a4a0384326e60fa0162aee048bec2b3b692d38657bd0b5da5",
+      "size": 237035,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_305/jacket_s_305.png",
+      "bundleName": "music/jacket/jacket_s_305",
+      "sha256": "e3cba3d299f83aece479f30cfb7af4941529d56e85dee3f360294323c5288af0",
+      "size": 523005,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_306/jacket_s_306.png",
+      "bundleName": "music/jacket/jacket_s_306",
+      "sha256": "a877db83978a54f5e7681b456634de0c6dbadea9adafb705687b4bda1b96e75c",
+      "size": 261728,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_307/jacket_s_307.png",
+      "bundleName": "music/jacket/jacket_s_307",
+      "sha256": "23e7120361bd1045a5729cc81c602bdb8fbf299e4374f1b2d6241f78d337129e",
+      "size": 517542,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_308/jacket_s_308.png",
+      "bundleName": "music/jacket/jacket_s_308",
+      "sha256": "f40296fcbd8a93c95cdefaded6db72e91550cd111a0dd84a49303c6b5cf6767e",
+      "size": 436063,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_309/jacket_s_309.png",
+      "bundleName": "music/jacket/jacket_s_309",
+      "sha256": "c4ba62c9804dd96c07d1657c4500b7adfe6bf2b23dcf872dd2bcb87f1833c4da",
+      "size": 636448,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_310/jacket_s_310.png",
+      "bundleName": "music/jacket/jacket_s_310",
+      "sha256": "29b1502fe8a3f545b67c1f3757306691df0c15507ff5b4032fa917fcf6f52e1f",
+      "size": 399534,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_311/jacket_s_311.png",
+      "bundleName": "music/jacket/jacket_s_311",
+      "sha256": "8df190670d1ef484e061d2407d854b22b25e72539ecceaa6c82efa013fdadaca",
+      "size": 828078,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_312/jacket_s_312.png",
+      "bundleName": "music/jacket/jacket_s_312",
+      "sha256": "6ba993a1c61c2a1ca6eb9afc0e14c73cd30e1cbc593b19fea7a9ed9325188a7d",
+      "size": 431555,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_313/jacket_s_313.png",
+      "bundleName": "music/jacket/jacket_s_313",
+      "sha256": "72cb107b7a9fb5317aa3dff94fde97e6bdc1e7c7a97da9b9e86ab6bd2e61ddb6",
+      "size": 44931,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_314/jacket_s_314.png",
+      "bundleName": "music/jacket/jacket_s_314",
+      "sha256": "89f64ba1a9b354f9a116265748246b829d4aea6acb927e727a31c18e51133503",
+      "size": 1321171,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_315/jacket_s_315.png",
+      "bundleName": "music/jacket/jacket_s_315",
+      "sha256": "92f7e241fd13c93ee4c215648102b97ee54f356f1893488abdf10e809a05ff6c",
+      "size": 532828,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_316/jacket_s_316.png",
+      "bundleName": "music/jacket/jacket_s_316",
+      "sha256": "02b713e93937409d0c5c72d3482021ed963314f36ce6a472d6f97de64d21ade5",
+      "size": 766427,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_317/jacket_s_317.png",
+      "bundleName": "music/jacket/jacket_s_317",
+      "sha256": "0ec829370fba7791b9c4cdc18a36d284e0260c57159097afc7db179429b7cb11",
+      "size": 959973,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_318/jacket_s_318.png",
+      "bundleName": "music/jacket/jacket_s_318",
+      "sha256": "4565544c2435cbb77f7fb5b53fe10bf5296313a000824b1e2facd599e082125e",
+      "size": 560937,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_319/jacket_s_319.png",
+      "bundleName": "music/jacket/jacket_s_319",
+      "sha256": "c54dc36ed59e0e6f2435f7293e0e340f42098b89d9d4dbb7f19503258fb79f44",
+      "size": 1048638,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_320/jacket_s_320.png",
+      "bundleName": "music/jacket/jacket_s_320",
+      "sha256": "2b7e2799cb3dc468248f3dabca07f3b44ca11ce91531e41f28d5a82a317113fe",
+      "size": 662143,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_321/jacket_s_321.png",
+      "bundleName": "music/jacket/jacket_s_321",
+      "sha256": "afc87abe696bd6ba9ca416d12b4e4a8de57d2cbeb2698ef419399129ad1203c4",
+      "size": 526500,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_322/jacket_s_322.png",
+      "bundleName": "music/jacket/jacket_s_322",
+      "sha256": "fcf5bc48a34dc9fe7b9659d964593c892a5709161f161ebc7685dd03ee150807",
+      "size": 647882,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_323/jacket_s_323.png",
+      "bundleName": "music/jacket/jacket_s_323",
+      "sha256": "4aa98a19dc5b816bcb1fbb1210f5d5ac861a0a8443fb8f6029b09d855de10030",
+      "size": 573541,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_324/jacket_s_324.png",
+      "bundleName": "music/jacket/jacket_s_324",
+      "sha256": "08a4d2e15dec5e02947709eaa501b7e6d2797e17527ed52e239ad37337f88ecf",
+      "size": 990073,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_325/jacket_s_325.png",
+      "bundleName": "music/jacket/jacket_s_325",
+      "sha256": "6e8c19ab343ff98e2ab1ce2d0c23f0fa9883731e7f5c9361377a1b39a27ed943",
+      "size": 1129859,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_326/jacket_s_326.png",
+      "bundleName": "music/jacket/jacket_s_326",
+      "sha256": "190711cec191805055280c4029d10edbb116ae9795942d51c28ef0723a3e93e6",
+      "size": 440907,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_327/jacket_s_327.png",
+      "bundleName": "music/jacket/jacket_s_327",
+      "sha256": "d41ad51f7eca8fa29c54a399129301b7053998766f17db22bc9d1c464f10e354",
+      "size": 854418,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_328/jacket_s_328.png",
+      "bundleName": "music/jacket/jacket_s_328",
+      "sha256": "be4a37a8d65267245eff6e4a09918a3b929fd00fbe4774a48113263430745668",
+      "size": 380041,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_329/jacket_s_329.png",
+      "bundleName": "music/jacket/jacket_s_329",
+      "sha256": "0fd398e5ec6c32cd8b8fdf4d0addf01237a08addc9f7edfed54d34210964a1bb",
+      "size": 414115,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_330/jacket_s_330.png",
+      "bundleName": "music/jacket/jacket_s_330",
+      "sha256": "f8ba813605680fe1581953233ddd514d8913c9f551e993dc0778360c37ebf8c7",
+      "size": 578541,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_331/jacket_s_331.png",
+      "bundleName": "music/jacket/jacket_s_331",
+      "sha256": "683ed0868bc0a09d2b5a138d98c163e6383a3ec33a8c02b07418ec8daf06fe34",
+      "size": 669466,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_332/jacket_s_332.png",
+      "bundleName": "music/jacket/jacket_s_332",
+      "sha256": "5a2899187f7798fb516a280d57488cab04b87936e3d534f96bfc61c1722db36d",
+      "size": 509614,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_333/jacket_s_333.png",
+      "bundleName": "music/jacket/jacket_s_333",
+      "sha256": "86d43d43c3828857c43962a994529f4e19416e475ab3d2de14cd9fa67a2d189a",
+      "size": 470500,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_334/jacket_s_334.png",
+      "bundleName": "music/jacket/jacket_s_334",
+      "sha256": "b87eb95ea9cacce12f6b349e9616c83e9104b83f17f658092c7e15ffce8e8523",
+      "size": 718649,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_335/jacket_s_335.png",
+      "bundleName": "music/jacket/jacket_s_335",
+      "sha256": "8384b6be8b7bde335ce8b535144d62e0bd7cca45641699acbb3683f7e8d1048f",
+      "size": 449928,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_336/jacket_s_336.png",
+      "bundleName": "music/jacket/jacket_s_336",
+      "sha256": "39054b0cb384a6f38b9155bbdb27574c2e5d7fc722fccfe5680c1b6bc9cb85a1",
+      "size": 935656,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_337/jacket_s_337.png",
+      "bundleName": "music/jacket/jacket_s_337",
+      "sha256": "e79e6c695d60afcd270bebbecb3c52306e191cfdee5988feec47bcfc4336622a",
+      "size": 893007,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_338/jacket_s_338.png",
+      "bundleName": "music/jacket/jacket_s_338",
+      "sha256": "99f86053aa0d9a83a1ffc57b4b57e4fb1442fe8e20f42c0a79e94b8883d8eb12",
+      "size": 827694,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_339/jacket_s_339.png",
+      "bundleName": "music/jacket/jacket_s_339",
+      "sha256": "58ee5993142d29fdc59e00af6188f28acba6820a223cf5089cf4ac8a5e6cfb86",
+      "size": 762532,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_340/jacket_s_340.png",
+      "bundleName": "music/jacket/jacket_s_340",
+      "sha256": "f4468b16256901a49867d80354887059eb61d9091028714684137a63d0ac9a46",
+      "size": 985336,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_341/jacket_s_341.png",
+      "bundleName": "music/jacket/jacket_s_341",
+      "sha256": "1704f389bb19cf9b9ebd7e590a3c934cd0c584943646f88855beeb1cd6ae84f0",
+      "size": 337291,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_342/jacket_s_342.png",
+      "bundleName": "music/jacket/jacket_s_342",
+      "sha256": "96c4f3162949c3e56f02b6c7ebc468da56dfe2ef582491079d7eb43ed8de1161",
+      "size": 756617,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_343/jacket_s_343.png",
+      "bundleName": "music/jacket/jacket_s_343",
+      "sha256": "3b2850c449c8710128ca96c6bf38c16d2abfe99b8ed457603df6cc0275a13dfa",
+      "size": 622812,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_344/jacket_s_344.png",
+      "bundleName": "music/jacket/jacket_s_344",
+      "sha256": "58696150aec8f936b97d67c7a9065b497e19d1c10b967f5845122835275a5bd2",
+      "size": 510029,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_345/jacket_s_345.png",
+      "bundleName": "music/jacket/jacket_s_345",
+      "sha256": "5b72c744dce69a2eda3e6d025b50467fe0ec843415c82419f5178caf01982c39",
+      "size": 807163,
+      "width": 740,
+      "height": 733
+    },
+    {
+      "path": "jacket_s_346/jacket_s_346.png",
+      "bundleName": "music/jacket/jacket_s_346",
+      "sha256": "faf6e79643e0ed280c12a85ff272d45edb51a686c8bb9a83a436e808f5ad1d42",
+      "size": 752126,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_347/jacket_s_347.png",
+      "bundleName": "music/jacket/jacket_s_347",
+      "sha256": "1a988c7401751726bd17361d21ce53b7a1cf5a251316de7647cfaf631d4f80be",
+      "size": 462962,
+      "width": 739,
+      "height": 739
+    },
+    {
+      "path": "jacket_s_348/jacket_s_348.png",
+      "bundleName": "music/jacket/jacket_s_348",
+      "sha256": "76e124e672c35e440da1f1408bd76223c650859738b4158754246d40d9d332fe",
+      "size": 1054801,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_349/jacket_s_349.png",
+      "bundleName": "music/jacket/jacket_s_349",
+      "sha256": "cfa970d9755da70b6555be96313612ff0ab1906f6f114c55be27343f3245ecd4",
+      "size": 709261,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_350/jacket_s_350.png",
+      "bundleName": "music/jacket/jacket_s_350",
+      "sha256": "dd21604e6cc7ddfff80954fee124f5ad80c37b5884b2b3fbac4280bed161d766",
+      "size": 817402,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_351/jacket_s_351.png",
+      "bundleName": "music/jacket/jacket_s_351",
+      "sha256": "dcd2dbd95c8eb223776bb24d969c4b657094716651718f0c865e457cc47f5be6",
+      "size": 536880,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_352/jacket_s_352.png",
+      "bundleName": "music/jacket/jacket_s_352",
+      "sha256": "3533d3e8a717e17eb5430582c3397e3e4026a63cce10061bbede68d8ef515d5d",
+      "size": 547878,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_352/jacket_s_352_org.png",
+      "bundleName": "music/jacket/jacket_s_352",
+      "sha256": "c7c0ca7202d7118f9ad1395802bbe09de883b18460908a62a038892632f9d65a",
+      "size": 471403,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_353/jacket_s_353.png",
+      "bundleName": "music/jacket/jacket_s_353",
+      "sha256": "62984542e967a92203c51339862f26515298bf2af83ca8ff3fce05249f23444b",
+      "size": 716045,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_354/jacket_s_354.png",
+      "bundleName": "music/jacket/jacket_s_354",
+      "sha256": "dff9e0914af90ee680db9296ecf9ac87945a76f0da469316d205d0f2b1bc228a",
+      "size": 400487,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_355/jacket_s_355.png",
+      "bundleName": "music/jacket/jacket_s_355",
+      "sha256": "2c8ca0ee323504709d5267164dd60b9edd8f297a990408d594fa8a18f791c3c7",
+      "size": 208373,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_356/jacket_s_356.png",
+      "bundleName": "music/jacket/jacket_s_356",
+      "sha256": "ff1d03f99202a687d8cf5e0d65d4b44708fdb2ded575b6e6c51067942d5f3208",
+      "size": 460647,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_357/jacket_s_357.png",
+      "bundleName": "music/jacket/jacket_s_357",
+      "sha256": "8c98c2588baa5c64015a656fcad3c15bb2021d51b19b81a44c6dd6839244c5d5",
+      "size": 426677,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_358/jacket_s_358.png",
+      "bundleName": "music/jacket/jacket_s_358",
+      "sha256": "340ba49ef024784057d90ac42eaae75a493d4727d46f334b07b71659ef947074",
+      "size": 893500,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_359/jacket_s_359.png",
+      "bundleName": "music/jacket/jacket_s_359",
+      "sha256": "5819e59fce2dca0e668b049d6116cfc7c1d61b425522c5fb3706a5ee88559c14",
+      "size": 357729,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_360/jacket_s_360.png",
+      "bundleName": "music/jacket/jacket_s_360",
+      "sha256": "1ebf630d5e06474429967000a06b1a90d7a19a91e259d814490d62cf46ad5a4a",
+      "size": 200818,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_361/jacket_s_361.png",
+      "bundleName": "music/jacket/jacket_s_361",
+      "sha256": "c5abbc17337625eb7c60a69b4b1200766d97c3cdb6e0e65a987e8ea7e69f15ec",
+      "size": 355085,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_362/jacket_s_362.png",
+      "bundleName": "music/jacket/jacket_s_362",
+      "sha256": "5081efa7f21fe39bff64797b0de92aa2bd6bdc8ca6485805aa019c954e18f513",
+      "size": 619687,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_363/jacket_s_363.png",
+      "bundleName": "music/jacket/jacket_s_363",
+      "sha256": "1d79efb4ae828f1a0ad641a0d11dc0167feb7595a63f873915c4e27dabfde6c5",
+      "size": 724863,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_364/jacket_s_364.png",
+      "bundleName": "music/jacket/jacket_s_364",
+      "sha256": "897122bc9c3bb93bbb8490d34c268b1cf76294a1792a435b8513038aef957bb8",
+      "size": 925251,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_365/jacket_s_365.png",
+      "bundleName": "music/jacket/jacket_s_365",
+      "sha256": "3d95789d9ee07803317693cc6195a15cfb7187b08bc7502d5bc9dd9b1950bf6e",
+      "size": 556236,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_366/jacket_s_366.png",
+      "bundleName": "music/jacket/jacket_s_366",
+      "sha256": "2b775017b9c02de46e9f30fb8297e8aed47818d4d809eb8c8d005e75e597f3ce",
+      "size": 386882,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_367/jacket_s_367.png",
+      "bundleName": "music/jacket/jacket_s_367",
+      "sha256": "bde55eeec74a751bedd4474ce12ad2b934374e9fbf8dd1f51fa5fb5dd395301b",
+      "size": 594914,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_368/jacket_s_368.png",
+      "bundleName": "music/jacket/jacket_s_368",
+      "sha256": "778539427ecd8168ebceb47e1b11132cc6616f313da74606fcf23bd5fd2961df",
+      "size": 522780,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_369/jacket_s_369.png",
+      "bundleName": "music/jacket/jacket_s_369",
+      "sha256": "68bdb1a2e6ad1d02e4e6a147d4fb89df51bd4a801cec6ed7dc4674b1c417a4b3",
+      "size": 397848,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_370/jacket_s_370.png",
+      "bundleName": "music/jacket/jacket_s_370",
+      "sha256": "094c8e9923a89ec1877fdcedabdf787bcb84db19d80efad9f736d3dcdf68f7db",
+      "size": 546266,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_372/jacket_s_372.png",
+      "bundleName": "music/jacket/jacket_s_372",
+      "sha256": "4c9d9ed6be25c53ec1f2aeef413f1a6883e05902eef3a3805482059a51ac21fb",
+      "size": 693397,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_373/jacket_s_373.png",
+      "bundleName": "music/jacket/jacket_s_373",
+      "sha256": "966d2b74ff5c97480dbc43606c96cdb43d860f0b96d0b7d397cb214f60c46447",
+      "size": 677459,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_374/jacket_s_374.png",
+      "bundleName": "music/jacket/jacket_s_374",
+      "sha256": "0e2742ab0fdd401eb8f36efb9449575d4af14300ce975c590edb910a08e0525d",
+      "size": 492305,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_375/jacket_s_375.png",
+      "bundleName": "music/jacket/jacket_s_375",
+      "sha256": "e5bd8b7bcb0e0228de7d956e696d6b65e992a6f1e267641577f98f56b68ab03b",
+      "size": 497300,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_376/jacket_s_376.png",
+      "bundleName": "music/jacket/jacket_s_376",
+      "sha256": "e7320ac2d79af1f99cdb7847591a66bd44bbdf740ec8f8f03878e428bc2c5679",
+      "size": 578102,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_377/jacket_s_377.png",
+      "bundleName": "music/jacket/jacket_s_377",
+      "sha256": "75e858f76046cb4c6abc08d75d0b6eb4bbdab3ea3c59160aba0e2cfda436e550",
+      "size": 554095,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_378/jacket_s_378.png",
+      "bundleName": "music/jacket/jacket_s_378",
+      "sha256": "5ba87522af911139e8dd969d3bd4d80a78a0f6f4d730dcd7dfb98b633360490a",
+      "size": 415458,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_379/jacket_s_379.png",
+      "bundleName": "music/jacket/jacket_s_379",
+      "sha256": "a2c5be3460e2d8a1c893d19b080f3d798d9a3082c7f851df08fac95ee0ba82c7",
+      "size": 308475,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_380/jacket_s_380.png",
+      "bundleName": "music/jacket/jacket_s_380",
+      "sha256": "1163828907fe0fede059ad85f6f5f81862617f00516de294c9818601eb90cd74",
+      "size": 455868,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_381/jacket_s_381.png",
+      "bundleName": "music/jacket/jacket_s_381",
+      "sha256": "20f1b01439b67604ea4f805b7842cf611a64345e0fbb46525279da3fab075b13",
+      "size": 1103909,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_382/jacket_s_382.png",
+      "bundleName": "music/jacket/jacket_s_382",
+      "sha256": "f87d0996c12a59c2a14476fa146e415918f570975b5927d83f1e942fe0804a47",
+      "size": 663482,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_383/jacket_s_383.png",
+      "bundleName": "music/jacket/jacket_s_383",
+      "sha256": "0fc97aaa27ae9623b6591dbcc6ab84171a1823e86f5181702c09054d9ce31d22",
+      "size": 392924,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_384/jacket_s_384.png",
+      "bundleName": "music/jacket/jacket_s_384",
+      "sha256": "540a6ec34d2194c946c798b5804b148e78779f442e25a79932837f225257f72e",
+      "size": 288664,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_385/jacket_s_385.png",
+      "bundleName": "music/jacket/jacket_s_385",
+      "sha256": "736196055fb6b3362e9f187ea8d022c6617ca8aacad3902b23f7202b96ea6ce7",
+      "size": 411154,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_386/jacket_s_386.png",
+      "bundleName": "music/jacket/jacket_s_386",
+      "sha256": "890575ac3fdc74ab59016ee563a0b915acf5cd789ca3c45ed99ebd8b273b9ac6",
+      "size": 704234,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_387/jacket_s_387.png",
+      "bundleName": "music/jacket/jacket_s_387",
+      "sha256": "9ab65b49e45e965803d4536152bc1cde0eeca9ec236cb90872d7f80697349c9a",
+      "size": 544108,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_388/jacket_s_388.png",
+      "bundleName": "music/jacket/jacket_s_388",
+      "sha256": "a333a8d111d0e39360fee4acb41d4a4afe6d6b35a40140cbe65d627c1c7dc331",
+      "size": 814576,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_390/jacket_s_390.png",
+      "bundleName": "music/jacket/jacket_s_390",
+      "sha256": "e97d51d51796195439792f345b581a6ea39c8599876484236e99bc59fdc60f07",
+      "size": 504250,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_391/jacket_s_391.png",
+      "bundleName": "music/jacket/jacket_s_391",
+      "sha256": "0ace919158db7df5b0ec185256ad3bf18172505c6701a69649de7b76523ce76c",
+      "size": 597028,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_392/jacket_s_392.png",
+      "bundleName": "music/jacket/jacket_s_392",
+      "sha256": "c3b29ceb0b68d277121eca0aa50780ec04ec2e8b1f9772c077354079b96d6da1",
+      "size": 821535,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_393/jacket_s_393.png",
+      "bundleName": "music/jacket/jacket_s_393",
+      "sha256": "4ae82a5689ca34bfc6c8806b9c30ff0e8062bf8bda61ce9d6121221a891055d2",
+      "size": 645524,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_394/jacket_s_394.png",
+      "bundleName": "music/jacket/jacket_s_394",
+      "sha256": "9e7a18cd7d30398fbbd3ad02fe3976adf7392d8b6799a24a92230f610a0ca27a",
+      "size": 553504,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_395/jacket_s_395.png",
+      "bundleName": "music/jacket/jacket_s_395",
+      "sha256": "2fd23d29e69899a012fa6f788b3816e98732df83a147e8b2ebf9a9ff2d6efcc0",
+      "size": 462075,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_396/jacket_s_396.png",
+      "bundleName": "music/jacket/jacket_s_396",
+      "sha256": "0ebabb7a3a89f545b113cfbe99dc72b77d037aa76190559b9acd7ffce5de37d7",
+      "size": 675562,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_397/jacket_s_397.png",
+      "bundleName": "music/jacket/jacket_s_397",
+      "sha256": "71a49b7664b3808d03e6b72bbe65263712c7c5093f3c2c2a18968302de9cb725",
+      "size": 1039778,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_398/jacket_s_398.png",
+      "bundleName": "music/jacket/jacket_s_398",
+      "sha256": "4d1b791a330dac5eef9170cf3a960676559adeb31f73167b35efd06d82ceb058",
+      "size": 628709,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_399/jacket_s_399.png",
+      "bundleName": "music/jacket/jacket_s_399",
+      "sha256": "5d727e36a5684e723f161cde24be5e7fabee4caceebf55bba4b5973102c569bb",
+      "size": 590119,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_400/jacket_s_400.png",
+      "bundleName": "music/jacket/jacket_s_400",
+      "sha256": "c40ec30e0c95b39d42798bcc775b4ae08fbd867a2e3e94c52f1d56941b2924bb",
+      "size": 555120,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_401/jacket_s_401.png",
+      "bundleName": "music/jacket/jacket_s_401",
+      "sha256": "5ce7845ea03c09d403dc5def4794acfb5c363629f391294dbfe2584c7a809447",
+      "size": 542739,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_402/jacket_s_402.png",
+      "bundleName": "music/jacket/jacket_s_402",
+      "sha256": "db82d06826235d4e62ed4e671616f3632b7fb831c756da85c19fdf02cec59adb",
+      "size": 499933,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_403/jacket_s_403.png",
+      "bundleName": "music/jacket/jacket_s_403",
+      "sha256": "6a5d969035373e1833b70d5f5953ab6f2b01769183efd20870cd6d01c0a1c00e",
+      "size": 864293,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_404/jacket_s_404.png",
+      "bundleName": "music/jacket/jacket_s_404",
+      "sha256": "f203a75bf9dde52aaf7db557bc627b65367634c8524ef7009ec78c03b8b32282",
+      "size": 507337,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_405/jacket_s_405.png",
+      "bundleName": "music/jacket/jacket_s_405",
+      "sha256": "e2bc171afdafde2993ab433f42d6cc4ae81af75717c18555c2b57f3737c64b23",
+      "size": 544380,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_406/jacket_s_406.png",
+      "bundleName": "music/jacket/jacket_s_406",
+      "sha256": "6cdd87a7537777c8dcfc950f68441ef560c7bda2a3ca3f282c3111bf77fe69d6",
+      "size": 770804,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_407/jacket_s_407.png",
+      "bundleName": "music/jacket/jacket_s_407",
+      "sha256": "42bdd2ed6e9d822a41d5ca2dc77371655cf864110b2c09b2a7b9fa328fe12834",
+      "size": 483678,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_408/jacket_s_408.png",
+      "bundleName": "music/jacket/jacket_s_408",
+      "sha256": "cafbbc0614cbad8e26da68339b775929b4c72a37972dbba81fe349a7372e7da3",
+      "size": 832079,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_409/jacket_s_409.png",
+      "bundleName": "music/jacket/jacket_s_409",
+      "sha256": "3f8ebcee2d8d8526286b92a7b1037ea665d7c814de61c3180ac9b872c86ddab0",
+      "size": 649962,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_410/jacket_s_410.png",
+      "bundleName": "music/jacket/jacket_s_410",
+      "sha256": "b57121c50c6521d8f276ba27e673deff95637bf0024774b09708044ed015775c",
+      "size": 673021,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_411/jacket_s_411.png",
+      "bundleName": "music/jacket/jacket_s_411",
+      "sha256": "a2828e0e2f2bf255c12a3b0e030293447e423eb360a3024b83536a98cb4b81d7",
+      "size": 744009,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_412/jacket_s_412.png",
+      "bundleName": "music/jacket/jacket_s_412",
+      "sha256": "fc34932d60a1ba11e7d02f554390de5419e235ab7ee467ee50507ab9d488fd68",
+      "size": 935116,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_413/jacket_s_413.png",
+      "bundleName": "music/jacket/jacket_s_413",
+      "sha256": "691c4a75229229e63e9bd2c6217222db73c2b68c7cb2096e236b4772a45cf9b1",
+      "size": 344165,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_414/jacket_s_414.png",
+      "bundleName": "music/jacket/jacket_s_414",
+      "sha256": "56b68368cf6951ac1aea67c04a98543accdfe17011f0e1488520309a322aa7c5",
+      "size": 909720,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_415/jacket_s_415.png",
+      "bundleName": "music/jacket/jacket_s_415",
+      "sha256": "af67b89408dc85796e3c271545160067817b512ef6687ad27abccc2c7461b242",
+      "size": 1159865,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_416/jacket_s_416.png",
+      "bundleName": "music/jacket/jacket_s_416",
+      "sha256": "a9aede503aa856eafb829392ad09b8579539ee12ff9e22e2457f98e196f972a3",
+      "size": 455573,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_417/jacket_s_417.png",
+      "bundleName": "music/jacket/jacket_s_417",
+      "sha256": "5d7469ed88560fa7f63890569dadc4890732b2e5b09aa8b2985adee18d322a2e",
+      "size": 723455,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_418/jacket_s_418.png",
+      "bundleName": "music/jacket/jacket_s_418",
+      "sha256": "f1251d152cb0aa3c62b199992f3faa33f4697cbcc5ed72232b726eac0ed63d30",
+      "size": 270892,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_420/jacket_s_420.png",
+      "bundleName": "music/jacket/jacket_s_420",
+      "sha256": "29ce9039700ced19359444175a6b803aa9bd61167b49a8cb02f82beb749790e2",
+      "size": 798332,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_421/jacket_s_421.png",
+      "bundleName": "music/jacket/jacket_s_421",
+      "sha256": "aeba70e4bf0782e82d162cd1015859487905ce7174b80fa625ed58cadfba2598",
+      "size": 558843,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_422/jacket_s_422.png",
+      "bundleName": "music/jacket/jacket_s_422",
+      "sha256": "219f760e5ea903afad0fab5a1ff79cf34ab9901652eeac55d26776faff4105f1",
+      "size": 759025,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_423/jacket_s_423.png",
+      "bundleName": "music/jacket/jacket_s_423",
+      "sha256": "63b23dad3e3ed6dc73c3ac96399afaf8dac5ae7ca560cc2c16d29259ba8084ca",
+      "size": 902190,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_424/jacket_s_424.png",
+      "bundleName": "music/jacket/jacket_s_424",
+      "sha256": "c6df96760030e48f816921b2a63a1fb15e383e53cebf11f48297536dbb2984a8",
+      "size": 370243,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_425/jacket_s_425.png",
+      "bundleName": "music/jacket/jacket_s_425",
+      "sha256": "96b0ac164c6867040b1a117b10b07a328a30c7078f408477f270cc6884845fd8",
+      "size": 904082,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_426/jacket_s_426.png",
+      "bundleName": "music/jacket/jacket_s_426",
+      "sha256": "761b2a0c89b5c5614757ed8cb7d4aee76b1eb6568734c1beb2dc2f75a6d67969",
+      "size": 453410,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_427/jacket_s_427.png",
+      "bundleName": "music/jacket/jacket_s_427",
+      "sha256": "1eeba21bb6db30307dae6b0af085c9b80412c7b130234420ba93f49b49dd8660",
+      "size": 549515,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_428/jacket_s_428.png",
+      "bundleName": "music/jacket/jacket_s_428",
+      "sha256": "477b3d7392f844478e0b7e41746cbf7370d6e8fa4a98d235db84f8f8119d1912",
+      "size": 926476,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_429/jacket_s_429.png",
+      "bundleName": "music/jacket/jacket_s_429",
+      "sha256": "93d01dff565a9cdb90439ab439376ac5a0ac50188ecf273b0071c0a4ca32eaa6",
+      "size": 757864,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_430/jacket_s_430.png",
+      "bundleName": "music/jacket/jacket_s_430",
+      "sha256": "1ee8e41e337cbdcc96c697eb426614ac0b56dd28938ed61ab19f1d23a20ebfac",
+      "size": 337659,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_431/jacket_s_431.png",
+      "bundleName": "music/jacket/jacket_s_431",
+      "sha256": "a609c2b5f20b5a95205cf5ca61692e10a0c8439878474690baac7f8be9c17c64",
+      "size": 976350,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_432/jacket_s_432.png",
+      "bundleName": "music/jacket/jacket_s_432",
+      "sha256": "8de5f9d0ae8985341b2468589ac32cfde0fdfca888cb501e3d6403fff0334478",
+      "size": 174973,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_433/jacket_s_433.png",
+      "bundleName": "music/jacket/jacket_s_433",
+      "sha256": "d53cc0e1d8cc3894f40aa6535dfff2a473ea783374db4f3acb94902619130c6d",
+      "size": 464510,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_434/jacket_s_434.png",
+      "bundleName": "music/jacket/jacket_s_434",
+      "sha256": "aab0f23ac5c2999b43fa3ea2383be92209cf97683e5db1ac1f53f28bb11fb543",
+      "size": 198040,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_435/jacket_s_435.png",
+      "bundleName": "music/jacket/jacket_s_435",
+      "sha256": "ea4342e652a97c667bc75ae5ded45eabec6b36485e803fe258ee786836970139",
+      "size": 342795,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_436/jacket_s_436.png",
+      "bundleName": "music/jacket/jacket_s_436",
+      "sha256": "9ccda903f004f67a6520b7350ce83ec3636d3d94fc22c42595d48d3fe6d1d68a",
+      "size": 741978,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_437/jacket_s_437.png",
+      "bundleName": "music/jacket/jacket_s_437",
+      "sha256": "7e9442bc1e9843bc00510010e0f295d13885a2226787c0644bb4ae4cf2288572",
+      "size": 894983,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_438/jacket_s_438.png",
+      "bundleName": "music/jacket/jacket_s_438",
+      "sha256": "7aa90fc39c76279c782decdfd0de300b72dec12773f915704bfd03150b92afe3",
+      "size": 661541,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_439/jacket_s_439.png",
+      "bundleName": "music/jacket/jacket_s_439",
+      "sha256": "8f95a2c8504ed0087a78557e4e04aa156bb2d46ec5821b7d57a50507666edc1a",
+      "size": 486813,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_440/jacket_s_440.png",
+      "bundleName": "music/jacket/jacket_s_440",
+      "sha256": "1dd16ccdef90201b58724772ab2f9b617c816f5e8b0cc147a59cbb88699f9660",
+      "size": 643139,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_441/jacket_s_441.png",
+      "bundleName": "music/jacket/jacket_s_441",
+      "sha256": "d9d899a7a1fc550c32eabcfb2389d4ea7d45e369e85f7ad393ee2259d7cce5b7",
+      "size": 768567,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_442/jacket_s_442.png",
+      "bundleName": "music/jacket/jacket_s_442",
+      "sha256": "a5750f0506b894f15c11fd82a71e9ef73ee3184e72e35e7c4cc23d1f6a343d7a",
+      "size": 519862,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_443/jacket_s_443.png",
+      "bundleName": "music/jacket/jacket_s_443",
+      "sha256": "e6472349c3232ec80f5f0b9f987919f179dc2dc47b65db8c47c8566147e4cc65",
+      "size": 679830,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_444/jacket_s_444.png",
+      "bundleName": "music/jacket/jacket_s_444",
+      "sha256": "ee7f28fcb75105cf60d7d957ef8c28cf9f2cc45b36127c4700ce488695175af4",
+      "size": 813834,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_445/jacket_s_445.png",
+      "bundleName": "music/jacket/jacket_s_445",
+      "sha256": "a45b28a6529650a02cd25450f8f9b5674a402a616eb058c99a201787d819b164",
+      "size": 562690,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_446/jacket_s_446.png",
+      "bundleName": "music/jacket/jacket_s_446",
+      "sha256": "1da7b747410eef45bc12b4a900a84ad9074b4951d691af0dbc04ad55e34b8d16",
+      "size": 391778,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_447/jacket_s_447.png",
+      "bundleName": "music/jacket/jacket_s_447",
+      "sha256": "18a99cd060d17fc04bdad5f80d7d50eee0034db7b3ea164fe3baef987655ec24",
+      "size": 976452,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_448/jacket_s_448.png",
+      "bundleName": "music/jacket/jacket_s_448",
+      "sha256": "4e609eaed45671cdd4f0447442eab0db734d25f34fcb5ed2100887737fd4d765",
+      "size": 1007395,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_449/jacket_s_449.png",
+      "bundleName": "music/jacket/jacket_s_449",
+      "sha256": "7a2da7dfd63f8f3b9992f917c76fc5c004d281f444bec9f9a001ae4042f3d1d3",
+      "size": 830154,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_450/jacket_s_450.png",
+      "bundleName": "music/jacket/jacket_s_450",
+      "sha256": "3b64d2a7427eeb15880235ce02b71eec5e88d603db249ca038b32a3a81140511",
+      "size": 584041,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_451/jacket_s_451.png",
+      "bundleName": "music/jacket/jacket_s_451",
+      "sha256": "a3a4dada0ee7781d677c803015aabae8d7ec4f409b2c87a01ed4d17160d597c7",
+      "size": 847086,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_452/jacket_s_452.png",
+      "bundleName": "music/jacket/jacket_s_452",
+      "sha256": "397dea5cebf6a033f26451c7789c5ebf7fd7859d06b9ac86b705884f1c3f4a3d",
+      "size": 475173,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_454/jacket_s_454.png",
+      "bundleName": "music/jacket/jacket_s_454",
+      "sha256": "972d051d9d67de4d09123eb6fdaeaf314e5f2189086972fd07d6be5a1678ed86",
+      "size": 805608,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_455/jacket_s_455.png",
+      "bundleName": "music/jacket/jacket_s_455",
+      "sha256": "1467ce65b38f5232c2de8b7743167539c74cb2d04c0595f44a0717e0919ea5aa",
+      "size": 945379,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_456/jacket_s_456.png",
+      "bundleName": "music/jacket/jacket_s_456",
+      "sha256": "1757bfb4d7e08044badbba9040f7f9863c1a236d4556ecd9cc0a538407458acf",
+      "size": 925935,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_457/jacket_s_457.png",
+      "bundleName": "music/jacket/jacket_s_457",
+      "sha256": "da16ac8b8b4c3661b9e56cca8fe07e0f46e47b564ab6d4290159ebb3d9bb2bdf",
+      "size": 289319,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_458/jacket_s_458.png",
+      "bundleName": "music/jacket/jacket_s_458",
+      "sha256": "77426482f8a3f45ac02533ad3ae9a4e68454767c8961e05837b365a7c7da3fe3",
+      "size": 192689,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_460/jacket_s_460.png",
+      "bundleName": "music/jacket/jacket_s_460",
+      "sha256": "43ca743e947111a1885529f6ea9112c2ffd938de72fd11c0636da3cf8a932afd",
+      "size": 914040,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_461/jacket_s_461.png",
+      "bundleName": "music/jacket/jacket_s_461",
+      "sha256": "d996c5c2a24df42025760ce63d4c4813041d746255d206e95ef17f2785ab73b7",
+      "size": 635471,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_462/jacket_s_462.png",
+      "bundleName": "music/jacket/jacket_s_462",
+      "sha256": "8c5e03b35743010d8331745cd831596cfd95161d73481b4b4ddb1bf87ffedd7e",
+      "size": 609284,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_463/jacket_s_463.png",
+      "bundleName": "music/jacket/jacket_s_463",
+      "sha256": "a9bc11d882aa8339d8414d17d55a08f23489dbc42bc5d228baf95d5d9e683a61",
+      "size": 853024,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_464/jacket_s_464.png",
+      "bundleName": "music/jacket/jacket_s_464",
+      "sha256": "8b2b053f36ae0e82b56160ce275baf286643c967670037d51617aa878415647a",
+      "size": 477950,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_465/jacket_s_465.png",
+      "bundleName": "music/jacket/jacket_s_465",
+      "sha256": "3b495b71eed69f04989c23703912a81dbec99e95418ad21e3e10de5723fe5358",
+      "size": 567452,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_466/jacket_s_466.png",
+      "bundleName": "music/jacket/jacket_s_466",
+      "sha256": "f20559c528bfa44d19e0c241ad883d2366b9a1c382f7587b550f93a194aa3d49",
+      "size": 1176086,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_467/jacket_s_467.png",
+      "bundleName": "music/jacket/jacket_s_467",
+      "sha256": "487d52cf48023e70fbf80a5d1e58673103098741ff230d5eae5362607b16ae35",
+      "size": 687282,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_468/jacket_s_468.png",
+      "bundleName": "music/jacket/jacket_s_468",
+      "sha256": "9ccec95ae5c02ffc95a744cc7a94c2ce5161f030b0f056e880a2e23819bc50aa",
+      "size": 319106,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_469/jacket_s_469.png",
+      "bundleName": "music/jacket/jacket_s_469",
+      "sha256": "313c6d562e58f66b35a144ddcb07909efc676d8359fd3276a0d7af6653751024",
+      "size": 178776,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_470/jacket_s_470.png",
+      "bundleName": "music/jacket/jacket_s_470",
+      "sha256": "aff31ec4d4263e0c173ace80d4e63fab4e4e9745b4ebb3b63a84fb53f89bd227",
+      "size": 540492,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_471/jacket_s_471.png",
+      "bundleName": "music/jacket/jacket_s_471",
+      "sha256": "3e58c6c80c4c9b34bcdde67a4890588f7c8a98173b29aefad95f4c822ebd06b6",
+      "size": 999108,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_472/jacket_s_472.png",
+      "bundleName": "music/jacket/jacket_s_472",
+      "sha256": "fa07f3f099ccbaa2b45d86a1e6ee5500e76c6145f63723f73ac1c1dce16f3cd3",
+      "size": 797177,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_473/jacket_s_473.png",
+      "bundleName": "music/jacket/jacket_s_473",
+      "sha256": "a0437e2521c34e87c134aa9b453af4738a79cd5da6f74121aafe37fe48c07e7c",
+      "size": 759075,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_474/jacket_s_474.png",
+      "bundleName": "music/jacket/jacket_s_474",
+      "sha256": "72bc7b7b90014f569cf7696ba3f100dc6cedf957d4dbee527caed26cd54e079d",
+      "size": 373421,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_475/jacket_s_475.png",
+      "bundleName": "music/jacket/jacket_s_475",
+      "sha256": "a62770e6cd5ec3d1d96f13694ba08a2e7ba675bdecb049e562571230cf555ccd",
+      "size": 599040,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_476/jacket_s_476.png",
+      "bundleName": "music/jacket/jacket_s_476",
+      "sha256": "f78ecd431f8af9acc06b6f19f75b0c29180ebe2ac73159ec1e08e826ab601864",
+      "size": 596758,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_477/jacket_s_477.png",
+      "bundleName": "music/jacket/jacket_s_477",
+      "sha256": "6c08e181c31b8b5a2872c47f771e3f5e7bcec1373a8f076ad60a8bf1dab0743b",
+      "size": 780707,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_478/jacket_s_478.png",
+      "bundleName": "music/jacket/jacket_s_478",
+      "sha256": "1ee1d157efbaa93e5dec15b0e70409363b143f01385d5cfbd1c7561989738bca",
+      "size": 976310,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_480/jacket_s_480.png",
+      "bundleName": "music/jacket/jacket_s_480",
+      "sha256": "2c44f733b114fc0d4a4be658a565ea1e0e7b15b2ee644bd04f63b1df5fe0ac19",
+      "size": 410722,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_481/jacket_s_481.png",
+      "bundleName": "music/jacket/jacket_s_481",
+      "sha256": "81c708852c6e6edae46497498ae813880a9d30f0425563b8bc89208a45f17bd2",
+      "size": 1036728,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_482/jacket_s_482.png",
+      "bundleName": "music/jacket/jacket_s_482",
+      "sha256": "70327540a0f33282ef0b40542fa8aa29b7c8bd5007e9aa75710b31485b27e1d0",
+      "size": 439171,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_483/jacket_s_483.png",
+      "bundleName": "music/jacket/jacket_s_483",
+      "sha256": "131239c90313724a2c76ee19b34a5190374816a4668cb8057720071ae62211cc",
+      "size": 408023,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_484/jacket_s_484.png",
+      "bundleName": "music/jacket/jacket_s_484",
+      "sha256": "7202c75436ed982ec8d636361ab26571b10a0f682b42d1e7a323786907c73798",
+      "size": 583809,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_485/jacket_s_485.png",
+      "bundleName": "music/jacket/jacket_s_485",
+      "sha256": "9fccddb8107ed3b75646be263f6b9c79c0ac4f739b39ceebadca44aaeae870b5",
+      "size": 187598,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_486/jacket_s_486.png",
+      "bundleName": "music/jacket/jacket_s_486",
+      "sha256": "887ea5cd3b551e7af3032ee2b9668f8cb7d96139ec99227affa9de9e79dd023a",
+      "size": 596694,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_487/jacket_s_487.png",
+      "bundleName": "music/jacket/jacket_s_487",
+      "sha256": "1a545c0d5bf61d80b6e2d0a1b5c8f1b6af0c90f4bd4d917d1ad81f6376e9dfb5",
+      "size": 634670,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_488/jacket_s_488.png",
+      "bundleName": "music/jacket/jacket_s_488",
+      "sha256": "2b0234777555c8a8ae8baebecebb5e63f385a37c86b5611c05ad19818f589c3e",
+      "size": 809923,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_489/jacket_s_489.png",
+      "bundleName": "music/jacket/jacket_s_489",
+      "sha256": "1ea275865520268fea19ece08f1a800bc545d98169f9712e27ec4576a82cc9f4",
+      "size": 673183,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_490/jacket_s_490.png",
+      "bundleName": "music/jacket/jacket_s_490",
+      "sha256": "ff031a065d80b628cfc9e38f2606762803ea7c414a140223b4107404d66bb071",
+      "size": 133502,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_491/jacket_s_491.png",
+      "bundleName": "music/jacket/jacket_s_491",
+      "sha256": "5c6a3532b5eff95bb2e68bea6fe12289399ab4063519e1dfa12eb6689bc7689d",
+      "size": 887648,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_492/jacket_s_492.png",
+      "bundleName": "music/jacket/jacket_s_492",
+      "sha256": "94ddb870b34a483501ecf7edc872d43b4f8844a0aa1bafa9cb8d39247594d301",
+      "size": 763085,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_493/jacket_s_493.png",
+      "bundleName": "music/jacket/jacket_s_493",
+      "sha256": "7d37104fa900111e0b136de010b1063bbe9e6f3123451b9dbbea682258b568ac",
+      "size": 520820,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_494/jacket_s_494.png",
+      "bundleName": "music/jacket/jacket_s_494",
+      "sha256": "d5c49603d2b377be06f9d5d908cce98a73746be99d8bd17a63fa1cd85ccc6458",
+      "size": 490885,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_495/jacket_s_495.png",
+      "bundleName": "music/jacket/jacket_s_495",
+      "sha256": "228570dca76f30e4d7ebb89a299389c701ea39a23d2abf325b807229bdd3f942",
+      "size": 594954,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_496/jacket_s_496.png",
+      "bundleName": "music/jacket/jacket_s_496",
+      "sha256": "bfc1d548859d30c776925657c95ee05676103f4edb9c7f46f1693d73f76a8c18",
+      "size": 702823,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_497/jacket_s_497.png",
+      "bundleName": "music/jacket/jacket_s_497",
+      "sha256": "5b810442aee1dfc9f516ee439cf17923ef853d7b71e34ebfd8d52aae44da9298",
+      "size": 901646,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_498/jacket_s_498.png",
+      "bundleName": "music/jacket/jacket_s_498",
+      "sha256": "af2591826c85057cb1118b2bd64d545a633f7b82ce89ba612aec9b357004b8c4",
+      "size": 644573,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_499/jacket_s_499.png",
+      "bundleName": "music/jacket/jacket_s_499",
+      "sha256": "49cfb5184220e4b9cd6fe4ddaadee97bfda1499ed2d683d8ab25ad224f4bda94",
+      "size": 315794,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_500/jacket_s_500.png",
+      "bundleName": "music/jacket/jacket_s_500",
+      "sha256": "2aef8bac1e7c1607f8caff850cbf42e6ea4efe07834e2112f8089d0687fdd993",
+      "size": 594114,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_501/jacket_s_501.png",
+      "bundleName": "music/jacket/jacket_s_501",
+      "sha256": "4c6e45f44a279bfbad23fda0dd22f1535b5c13eb998d5d68370f6718176ceae3",
+      "size": 45137,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_502/jacket_s_502.png",
+      "bundleName": "music/jacket/jacket_s_502",
+      "sha256": "f506f59b0fe70c06a31f0ac32be49e0abb29540bebf8f93620efb4935ac3f0c4",
+      "size": 623051,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_503/jacket_s_503.png",
+      "bundleName": "music/jacket/jacket_s_503",
+      "sha256": "76417c6bca6f58091ec2eae11f45628d17d2b78e67ebb362a5266fcd030a06ef",
+      "size": 1073206,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_504/jacket_s_504.png",
+      "bundleName": "music/jacket/jacket_s_504",
+      "sha256": "084e01e43270b5e7cbf02ed26e8a3b5c02ac88a8f5d26fe438f0c90982db89f3",
+      "size": 532003,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_505/jacket_s_505.png",
+      "bundleName": "music/jacket/jacket_s_505",
+      "sha256": "09d492c4762a4b3c6f645838c2bc416f20c3bb01a18a25b2e1897fd7fff46c5a",
+      "size": 511238,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_506/jacket_s_506.png",
+      "bundleName": "music/jacket/jacket_s_506",
+      "sha256": "49053414480bd5e2ac176d914fd077ecf4d962c0d40df0681f95300324af2d3b",
+      "size": 692054,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_507/jacket_s_507.png",
+      "bundleName": "music/jacket/jacket_s_507",
+      "sha256": "d33a55eb213e98c6bf5c368bc67404cecde973e4f02fe764dd1516424e3f8071",
+      "size": 831359,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_508/jacket_s_508.png",
+      "bundleName": "music/jacket/jacket_s_508",
+      "sha256": "ec5bc33af166cd57faae91f103bd043c59e3832d2c861dc34942434d6a849681",
+      "size": 565179,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_509/jacket_s_509.png",
+      "bundleName": "music/jacket/jacket_s_509",
+      "sha256": "b7e2fc55f0a9a09e67e53d80eacd683b526c6dc3cd248f748b2416f5d95da596",
+      "size": 316540,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_510/jacket_s_510.png",
+      "bundleName": "music/jacket/jacket_s_510",
+      "sha256": "314d5f406d4b186d3eeb23ec1742ab7b50288cfce1900ffcca0ffeb7e170b0e9",
+      "size": 762795,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_511/jacket_s_511.png",
+      "bundleName": "music/jacket/jacket_s_511",
+      "sha256": "25c816836484bbec5014cd1208ad83af36cb44480ffb7445d5cc28f02b5daa7e",
+      "size": 576993,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_512/jacket_s_512.png",
+      "bundleName": "music/jacket/jacket_s_512",
+      "sha256": "48378409da7df5087986d5528b0d7204ebb53f530478eeb3e57e1b90db6a6c22",
+      "size": 598063,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_513/jacket_s_513.png",
+      "bundleName": "music/jacket/jacket_s_513",
+      "sha256": "1b31777a578ed2cc51d7f44ad343ea3c9b7ab0562212c1fe5d90c51638c2013c",
+      "size": 1031271,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_515/jacket_s_515.png",
+      "bundleName": "music/jacket/jacket_s_515",
+      "sha256": "f2636620214c3f02175086e81447fe00cc923c4c9cd020c85f943f0ca680d94d",
+      "size": 96034,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_516/jacket_s_516.png",
+      "bundleName": "music/jacket/jacket_s_516",
+      "sha256": "c370b184c05e515823cf9dee1faf9f474ad061e5e3bc2dea94ca2c40fe14c8ae",
+      "size": 814293,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_517/jacket_s_517.png",
+      "bundleName": "music/jacket/jacket_s_517",
+      "sha256": "bdc20e78021e4d66432aa3023be64bea890615f1ee07a9881a08e5840b043a23",
+      "size": 742363,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_518/jacket_s_518.png",
+      "bundleName": "music/jacket/jacket_s_518",
+      "sha256": "e05a158b3a104f85d7776f3a8ad6a54df4af1bfb95cc247f76e261f46541cbce",
+      "size": 879018,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_519/jacket_s_519.png",
+      "bundleName": "music/jacket/jacket_s_519",
+      "sha256": "a7173467eb4bb1c278e0b42c0e66779e759a0b0c526e77bc7c0ea6c84a94bf28",
+      "size": 639683,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_520/jacket_s_520.png",
+      "bundleName": "music/jacket/jacket_s_520",
+      "sha256": "eadb0760f5c67e424ea29c12456fd9bb9b63c41ee77136614265b2da7c2a59b1",
+      "size": 99373,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_521/jacket_s_521.png",
+      "bundleName": "music/jacket/jacket_s_521",
+      "sha256": "187aec3af89462f7b0a31dccbf45a28e182a7b7a81ef7f7cc10e10f9806f7289",
+      "size": 346218,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_522/jacket_s_522.png",
+      "bundleName": "music/jacket/jacket_s_522",
+      "sha256": "656d9dbd2bbb44ee9fdc5048a89b3bc0be71d0cee526dfeb578c05ebe1c3864e",
+      "size": 93892,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_523/jacket_s_523.png",
+      "bundleName": "music/jacket/jacket_s_523",
+      "sha256": "b1390dd0d8a35b6963bdf17113be29fba394387f3af2c0769281904002263546",
+      "size": 519257,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_524/jacket_s_524.png",
+      "bundleName": "music/jacket/jacket_s_524",
+      "sha256": "92ec16659a1ec28027ba2293b50808b90e5f146d0aa59142bb962f8782155031",
+      "size": 530078,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_525/jacket_s_525.png",
+      "bundleName": "music/jacket/jacket_s_525",
+      "sha256": "0646e9d133cff06414fe3f260b6ce13f8503e099552300f7e82f225199f28afd",
+      "size": 875969,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_526/jacket_s_526.png",
+      "bundleName": "music/jacket/jacket_s_526",
+      "sha256": "e541aa9dd2a6bfa3f12f632b7967ea3d1aac2670fc5d882734b51de78402c0ac",
+      "size": 430531,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_527/jacket_s_527.png",
+      "bundleName": "music/jacket/jacket_s_527",
+      "sha256": "4fe19c2934a330a2b1e0545a3e97f0de0b5c7d66c927bf9a7530027e88d10c77",
+      "size": 348442,
+      "width": 740,
+      "height": 724
+    },
+    {
+      "path": "jacket_s_529/jacket_s_529.png",
+      "bundleName": "music/jacket/jacket_s_529",
+      "sha256": "1f71711e8c0c9e16198ae70ccd2430475ba07b577dab01a33211ea68046d25ce",
+      "size": 973077,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_530/jacket_s_530.png",
+      "bundleName": "music/jacket/jacket_s_530",
+      "sha256": "b630689574441c669a92f9e22e323692ac9c0be07423c1bd5116e022057a06c5",
+      "size": 613815,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_531/jacket_s_531.png",
+      "bundleName": "music/jacket/jacket_s_531",
+      "sha256": "6790818e4531e48e792b7103062e55124a556e3819effb601f4e4a792ee84962",
+      "size": 327361,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_532/jacket_s_532.png",
+      "bundleName": "music/jacket/jacket_s_532",
+      "sha256": "7a2c0956a26410dfcf82fd432657ecea67c17e0662544213c801317b04963d2e",
+      "size": 539238,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_533/jacket_s_533.png",
+      "bundleName": "music/jacket/jacket_s_533",
+      "sha256": "84c39725d495f94f07fcbc4af27b69b4ccb28bedcba75eb9233c4957b363a47e",
+      "size": 552467,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_534/jacket_s_534.png",
+      "bundleName": "music/jacket/jacket_s_534",
+      "sha256": "0ba3b1215b4ee9bb81d9400c0fccb9b002b197523e11c4e7f7734c27b38a04b4",
+      "size": 813158,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_536/jacket_s_536.png",
+      "bundleName": "music/jacket/jacket_s_536",
+      "sha256": "49fcfc4360038769e12856bca37e4851ac16f1e0afc2ecfc31b59864cefc6424",
+      "size": 646817,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_537/jacket_s_537.png",
+      "bundleName": "music/jacket/jacket_s_537",
+      "sha256": "e3ec4b7002a57802abf05fc8c3524e6a4f5aef884ea303e48d814e09bce6529e",
+      "size": 290709,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_537/jacket_s_537_org.png",
+      "bundleName": "music/jacket/jacket_s_537",
+      "sha256": "f05c944d88e7435e76f67d96fcb7f62d0a169ce17c6fab31d4c2dc2b274cec0e",
+      "size": 176820,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_538/jacket_s_538.png",
+      "bundleName": "music/jacket/jacket_s_538",
+      "sha256": "7423f03d4b4fc02bd0b6c9d76452dd9aa65b25ac2bb5418aed24e358ac6538d4",
+      "size": 291598,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_539/jacket_s_539.png",
+      "bundleName": "music/jacket/jacket_s_539",
+      "sha256": "ba4d7e7ce4ca119427cd7f78636f1078b185d8fbada978138efd48767d5c59d0",
+      "size": 645733,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_540/jacket_s_540.png",
+      "bundleName": "music/jacket/jacket_s_540",
+      "sha256": "86af44bcdb426ff39c394e73f6a6539cd3dd5dd3c5c6b4f7a47303f085037867",
+      "size": 1074802,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_541/jacket_s_541.png",
+      "bundleName": "music/jacket/jacket_s_541",
+      "sha256": "3807f5b32d0e88a7cbd0ac81ec14f1f5e630e494c47068e798be42acc53eb4c4",
+      "size": 469705,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_542/jacket_s_542.png",
+      "bundleName": "music/jacket/jacket_s_542",
+      "sha256": "03beb9c5bc518882b030664b38098b0a0bbad66502e18663576d228f3f83583a",
+      "size": 706299,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_543/jacket_s_543.png",
+      "bundleName": "music/jacket/jacket_s_543",
+      "sha256": "7aa404abd022fde995b5b205ac4b08ade7291647265c2e0828295b1e700761c4",
+      "size": 285795,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_544/jacket_s_544.png",
+      "bundleName": "music/jacket/jacket_s_544",
+      "sha256": "f32f767353bdbe9006152fde930fff7890bdc22ba76240eb23f55f4dc3b49175",
+      "size": 760142,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_545/jacket_s_545.png",
+      "bundleName": "music/jacket/jacket_s_545",
+      "sha256": "b5b5927c3f3737a90a8395cbac3e1466a3f4f059efdb42f52dd15fc58c29a723",
+      "size": 270292,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_546/jacket_s_546.png",
+      "bundleName": "music/jacket/jacket_s_546",
+      "sha256": "2ef4962ac0f6e135148fb838b181a54224c52d093668c402d7a1a92df2930041",
+      "size": 450598,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_547/jacket_s_547.png",
+      "bundleName": "music/jacket/jacket_s_547",
+      "sha256": "c4cb4818aa2e6fb0be95c5d3c511071e3269605584e7e154f4a558e89dcf94d7",
+      "size": 302580,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_548/jacket_s_548.png",
+      "bundleName": "music/jacket/jacket_s_548",
+      "sha256": "c8a469f248595630d6a4abe711359c75b49796c78a3193440e75c381b669e0cd",
+      "size": 736815,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_549/jacket_s_549.png",
+      "bundleName": "music/jacket/jacket_s_549",
+      "sha256": "ecbeb3c97b829fa9cb1fe4317eff87f519a93925cc5b9af55edf81be1b390f74",
+      "size": 892238,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_550/jacket_s_550.png",
+      "bundleName": "music/jacket/jacket_s_550",
+      "sha256": "e6602d6c6fa962d4a25ec95bc27a5de3f132cdee99efb3ec1691485a7c7960d1",
+      "size": 946769,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_551/jacket_s_551.png",
+      "bundleName": "music/jacket/jacket_s_551",
+      "sha256": "a99307b69f1752852494276bd94be1501e3abaa821347623d6ba8efee7dd4ada",
+      "size": 197775,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_552/jacket_s_552.png",
+      "bundleName": "music/jacket/jacket_s_552",
+      "sha256": "c4bdbdde54ae2082c0d463e5a5f9ef405f20930821c34a5d7a5beed0f2ac75b0",
+      "size": 572730,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_553/jacket_s_553.png",
+      "bundleName": "music/jacket/jacket_s_553",
+      "sha256": "1df8b23c45d99ecdce8c4a4d6bf7158ef6194e55ddd85458d8dbba8578340d68",
+      "size": 674423,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_554/jacket_s_554.png",
+      "bundleName": "music/jacket/jacket_s_554",
+      "sha256": "c89b2d839d63d52a8a86e3167d9982360f8bd9c5d29440e1284ccc5ca2526d71",
+      "size": 521864,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_555/jacket_s_555.png",
+      "bundleName": "music/jacket/jacket_s_555",
+      "sha256": "2db0874a83802bc1c35cea0f8c918c98dadf89a3f546ba7db658555d40d48a57",
+      "size": 953271,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_556/jacket_s_556.png",
+      "bundleName": "music/jacket/jacket_s_556",
+      "sha256": "0a2388c229e87876467f2a03b55f803f47aade8b5394cc6c055c1141934c8b9a",
+      "size": 349444,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_557/jacket_s_557.png",
+      "bundleName": "music/jacket/jacket_s_557",
+      "sha256": "3362c6cca76ef65ddd59403ec718dc506d4e4885c74f5f452063fcf9430f8ce4",
+      "size": 643841,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_558/jacket_s_558.png",
+      "bundleName": "music/jacket/jacket_s_558",
+      "sha256": "f55ba2a80e9b2fc5fcf073a95eb332d9dd67c693a7586c4775051dda1ae75046",
+      "size": 1098998,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_559/jacket_s_559.png",
+      "bundleName": "music/jacket/jacket_s_559",
+      "sha256": "ccd0da6a9a30e7165462f2ea921772b4f81c01d8b4349de1376b118cc8de40fa",
+      "size": 955614,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_560/jacket_s_560.png",
+      "bundleName": "music/jacket/jacket_s_560",
+      "sha256": "7473af18d1e1f63673ed64004b9cde647099b09ccf15621c6eef411e060c84c0",
+      "size": 781821,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_561/jacket_s_561.png",
+      "bundleName": "music/jacket/jacket_s_561",
+      "sha256": "d3ed37fab4ff199cd80a6b20b06db2caa2824bf67ecd55134e3967524adb7ae5",
+      "size": 616389,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_562/jacket_s_562.png",
+      "bundleName": "music/jacket/jacket_s_562",
+      "sha256": "732e5c127702159c54a20e60ea6b5a75159b1736f5fe70bf5307dd4ef58d9aa7",
+      "size": 752672,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_564/jacket_s_564.png",
+      "bundleName": "music/jacket/jacket_s_564",
+      "sha256": "d052512b672a345170e0f64a04ab47e58832d32e7f73da86ed8b308412330cf3",
+      "size": 754150,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_565/jacket_s_565.png",
+      "bundleName": "music/jacket/jacket_s_565",
+      "sha256": "788699bfd04030b436c6e762dd5c795e77002b4453750938a006f87a1b840ae7",
+      "size": 765033,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_566/jacket_s_566.png",
+      "bundleName": "music/jacket/jacket_s_566",
+      "sha256": "eec0d9798dab305190524b82a1748b6ab93920659cedc067733614d81803ad13",
+      "size": 480854,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_567/jacket_s_567.png",
+      "bundleName": "music/jacket/jacket_s_567",
+      "sha256": "a6cc614652cfcf7feeea126b861a6cbec360a233db13a4a67a496f61f29d47ba",
+      "size": 188568,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_569/jacket_s_569.png",
+      "bundleName": "music/jacket/jacket_s_569",
+      "sha256": "95d1f13e42ff875a8ea4544fbec37eaddca3609cf4af8d8b3a1d2ec5a0ff7ff9",
+      "size": 942453,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_570/jacket_s_570.png",
+      "bundleName": "music/jacket/jacket_s_570",
+      "sha256": "04d4b702df87e37e0a0bcde23db3745c3cc77934aaf213d9c9a9784d8c79d369",
+      "size": 512118,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_571/jacket_s_571.png",
+      "bundleName": "music/jacket/jacket_s_571",
+      "sha256": "1f886f149a78fc8a2895eafb599916533b90a39ba32557e109934ff60fd47595",
+      "size": 582693,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_572/jacket_s_572.png",
+      "bundleName": "music/jacket/jacket_s_572",
+      "sha256": "345654a8b1b926eb9e92a8fd4e6a83577619e9d608d03fbac8cf14bfbd50b087",
+      "size": 1024169,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_573/jacket_s_573.png",
+      "bundleName": "music/jacket/jacket_s_573",
+      "sha256": "6aaf180ce729f7ea5c290aa0943b45155cdc4e4c9e20a91870f520736421f4bf",
+      "size": 700694,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_574/jacket_s_574.png",
+      "bundleName": "music/jacket/jacket_s_574",
+      "sha256": "d89067dbfdc85054b1f845c6b3eaf7d8ee9ee7df3297cb90ea430872342d822b",
+      "size": 693978,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_575/jacket_s_575.png",
+      "bundleName": "music/jacket/jacket_s_575",
+      "sha256": "bdd4040e4fb87f1cd2815848606579af0d3b9ba8e3baed0cb64ced4781c64d78",
+      "size": 447317,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_576/jacket_s_576.png",
+      "bundleName": "music/jacket/jacket_s_576",
+      "sha256": "5e3d7acd5c85ad14fa28163c8d7a3098dcf2d539032aebc6f878349a06b4ffdb",
+      "size": 861034,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_577/jacket_s_577.png",
+      "bundleName": "music/jacket/jacket_s_577",
+      "sha256": "ca90d3d202fbc346fd0b3aafd6daefeb8db8996e505dc546a4fd1ad4f5aa1fdd",
+      "size": 473425,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_578/jacket_s_578.png",
+      "bundleName": "music/jacket/jacket_s_578",
+      "sha256": "369f4b96facc96f4babe816ef034ebdd086540bc3a016556b93e7dd6650770f0",
+      "size": 492368,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_579/jacket_s_579_org_01.png",
+      "bundleName": "music/jacket/jacket_s_579",
+      "sha256": "07e1636c83d9e3fea64535e69025f38bffd282e8c4d39cffc6ca01499dc9cdde",
+      "size": 76541,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_579/jacket_s_579.png",
+      "bundleName": "music/jacket/jacket_s_579",
+      "sha256": "6946b6d5fcd4c0df2b1c2f04f1235b2dcb697037f486afd6d7b9f2af733d32f3",
+      "size": 639180,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_580/jacket_s_580.png",
+      "bundleName": "music/jacket/jacket_s_580",
+      "sha256": "099a00016e896da4486bc72ba6e9264bebe7120590e7dccafc93d78d73c5130c",
+      "size": 975785,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_581/jacket_s_581.png",
+      "bundleName": "music/jacket/jacket_s_581",
+      "sha256": "fa71dc4b9a7a2b32242c8e66862adac291a179213641be630643512f59266530",
+      "size": 986093,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_582/jacket_s_582.png",
+      "bundleName": "music/jacket/jacket_s_582",
+      "sha256": "114667ef9a942d81d6dbf9b7c08d415e589e76f69f233d510a9275ec04b19eb6",
+      "size": 375692,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_583/jacket_s_583.png",
+      "bundleName": "music/jacket/jacket_s_583",
+      "sha256": "8a1f123292ae83eab6f0fe592955b1852988e48441d876fcac5a2044e0bfaec9",
+      "size": 512143,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_584/jacket_s_584.png",
+      "bundleName": "music/jacket/jacket_s_584",
+      "sha256": "583135f99b4d4b8efd20812da678b50eddd24a49d59f95be166590b987d96f1a",
+      "size": 264998,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_585/jacket_s_585.png",
+      "bundleName": "music/jacket/jacket_s_585",
+      "sha256": "fd7a0dcaf0ebfb07262d27146bebe4dea5b5c80fdd24ec2cf886dc48fb6c2689",
+      "size": 660967,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_585/jacket_s_585_org.png",
+      "bundleName": "music/jacket/jacket_s_585",
+      "sha256": "e52635a04af20c4fc3e99af8785a317168d30091bd6b57eaf6ab85fa6b0a5cbf",
+      "size": 752187,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_586/jacket_s_586.png",
+      "bundleName": "music/jacket/jacket_s_586",
+      "sha256": "7761bce9ec721b0358f0adfa08ea357d3ed17581f155cba5b279048fa13f84fe",
+      "size": 834668,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_587/jacket_s_587.png",
+      "bundleName": "music/jacket/jacket_s_587",
+      "sha256": "59a26ea8c61586cfe319392bedd09e5cba55646cba2f910785fda5c681265cfb",
+      "size": 265407,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_588/jacket_s_588.png",
+      "bundleName": "music/jacket/jacket_s_588",
+      "sha256": "0ac0663f55213fa45320f03e4729649e496cf27132948df55105ba1f98ec7987",
+      "size": 749338,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_589/jacket_s_589.png",
+      "bundleName": "music/jacket/jacket_s_589",
+      "sha256": "c33e74686de9198219cd166d056dbcd058a78f28ff4b3c985947f88b23526619",
+      "size": 596111,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_590/jacket_s_590.png",
+      "bundleName": "music/jacket/jacket_s_590",
+      "sha256": "f900ebe4c15ea3c5185f3871302dea53d111196ec18fc5098cf2f8bdee5e1fad",
+      "size": 890050,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_591/jacket_s_591.png",
+      "bundleName": "music/jacket/jacket_s_591",
+      "sha256": "4729a664855b587b22b17077b408a238b323a8596d120d580194e7fdc5eaf74a",
+      "size": 1154164,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_592/jacket_s_592.png",
+      "bundleName": "music/jacket/jacket_s_592",
+      "sha256": "a47ec50e153401685ce55d2fbae16391ee602562fcbfef521686c4ad5b800cc6",
+      "size": 632888,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_593/jacket_s_593.png",
+      "bundleName": "music/jacket/jacket_s_593",
+      "sha256": "a0ae21c37f974075332ff5e404e145b9b09c11c1f33f91a1920e1e826909b602",
+      "size": 829287,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_594/jacket_s_594.png",
+      "bundleName": "music/jacket/jacket_s_594",
+      "sha256": "65e41aab36b3fa8494bc677637b0606fdc392d55721af6ce8375478b98b3b177",
+      "size": 677169,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_595/jacket_s_595.png",
+      "bundleName": "music/jacket/jacket_s_595",
+      "sha256": "7f496f2b931a1a527518fd7e5a012656598a1707967b23c7a5ca2653d53121d3",
+      "size": 655540,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_596/jacket_s_596.png",
+      "bundleName": "music/jacket/jacket_s_596",
+      "sha256": "48f02aa066a7394257a8599bda9bf8f001a0ec061ed8b6bba6b39aba1b5dd291",
+      "size": 801097,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_597/jacket_s_597.png",
+      "bundleName": "music/jacket/jacket_s_597",
+      "sha256": "7af4cacbbaaf4901b718f05ecd000c3e0edb42413d90e86279b482302039aadc",
+      "size": 987277,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_600/jacket_s_600.png",
+      "bundleName": "music/jacket/jacket_s_600",
+      "sha256": "fe9d59ecd384ab10c995f16d3a614cc0f1eb51a37711db55f1bfb48bcb544fb1",
+      "size": 657318,
+      "width": 740,
+      "height": 739
+    },
+    {
+      "path": "jacket_s_601/jacket_s_601.png",
+      "bundleName": "music/jacket/jacket_s_601",
+      "sha256": "b01d7818aba56ccbaaf669e4e16db20a081852f097db997dfc960c31da58fe1b",
+      "size": 656586,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_603/jacket_s_603.png",
+      "bundleName": "music/jacket/jacket_s_603",
+      "sha256": "c841a594ea9f2666bda2e9fe2d7fa81ea2196ec71c98ec4ec4c1ad56afca7655",
+      "size": 865025,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_604/jacket_s_604.png",
+      "bundleName": "music/jacket/jacket_s_604",
+      "sha256": "ea1953dd25d639c3380ee64392048dedf85a7339234b2a1fa1651fbadc53f93d",
+      "size": 749721,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_605/jacket_s_605.png",
+      "bundleName": "music/jacket/jacket_s_605",
+      "sha256": "00a88ad717db0188b0017ac3af0acf4bef1bab196a66701792d7241fb743ba8c",
+      "size": 750043,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_606/jacket_s_606.png",
+      "bundleName": "music/jacket/jacket_s_606",
+      "sha256": "3928d62ee0b77d7c9046b2f3a6f3d90ae90d4ebf32463b4805986faaca18a529",
+      "size": 817228,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_607/jacket_s_607.png",
+      "bundleName": "music/jacket/jacket_s_607",
+      "sha256": "9e3d721f2dc334e00fe26467f650ef38e0b81b0e70bc17f22b6dae40f2c281ea",
+      "size": 512818,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_608/jacket_s_608.png",
+      "bundleName": "music/jacket/jacket_s_608",
+      "sha256": "afbdd430d5463157d918edeac0dac1602f9d10c2166375456f5853cc8db6257d",
+      "size": 354582,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_610/jacket_s_610.png",
+      "bundleName": "music/jacket/jacket_s_610",
+      "sha256": "8e2ab1770d9f8f1e998a696af57ac068449b5aa3f8eb0c3f88ae6c43570bff9b",
+      "size": 786586,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_611/jacket_s_611.png",
+      "bundleName": "music/jacket/jacket_s_611",
+      "sha256": "43f1dfcb30e7f6f2938ba9f9eda27ca76fcad8774e9de8f6416840d270b39ed5",
+      "size": 885705,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_612/jacket_s_612.png",
+      "bundleName": "music/jacket/jacket_s_612",
+      "sha256": "a708f5e971c94925c75fb4495f9e8ff029144ff37f4a18a72c6d6358f5f02841",
+      "size": 968582,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_613/jacket_s_613.png",
+      "bundleName": "music/jacket/jacket_s_613",
+      "sha256": "676770a01308a0eac8a5efd3f99659b0652aca87df3a10e02a6318d8644e5c1e",
+      "size": 991474,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_614/jacket_s_614.png",
+      "bundleName": "music/jacket/jacket_s_614",
+      "sha256": "f9f1d9f01b8180192ab9c67fbb525a031c916cbcf08def09a96475a16d656820",
+      "size": 831920,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_615/jacket_s_615.png",
+      "bundleName": "music/jacket/jacket_s_615",
+      "sha256": "ed4909f1df0c80a3907b18fcbc415bc2cd83b7d1f53c5169f66b951462656adb",
+      "size": 767876,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_616/jacket_s_616.png",
+      "bundleName": "music/jacket/jacket_s_616",
+      "sha256": "ff8705c1397be9f9bef0e8e6ec886623752dcb8f059a4abff330f5c43e3b41bf",
+      "size": 950174,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_617/jacket_s_617.png",
+      "bundleName": "music/jacket/jacket_s_617",
+      "sha256": "9ed757bd63967d382bbfe486cb41166a2e316e551377d9aea00b25b9aa02f1d7",
+      "size": 922627,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_618/jacket_s_618.png",
+      "bundleName": "music/jacket/jacket_s_618",
+      "sha256": "d2ad724b8acf60002615cc3bcf886c26ef97264a0d7189a88e9f11db5b958c4b",
+      "size": 969930,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_619/jacket_s_619.png",
+      "bundleName": "music/jacket/jacket_s_619",
+      "sha256": "9547cc6ba947e5c12f457fc9e040db415f3b5fbe71d51de97fce98b0d16beb38",
+      "size": 787999,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_620/jacket_s_620.png",
+      "bundleName": "music/jacket/jacket_s_620",
+      "sha256": "b876c66947872152c207a6e5d7f6e68d6aa3d1bd548221e14843a1cbd8e73b1f",
+      "size": 131589,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_621/jacket_s_621.png",
+      "bundleName": "music/jacket/jacket_s_621",
+      "sha256": "e11b23ddce0a6c46b7cc57ba1b49e76adcc8d384d8f7f7c0934ce33876f437b7",
+      "size": 990778,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_622/jacket_s_622.png",
+      "bundleName": "music/jacket/jacket_s_622",
+      "sha256": "a872eb9eaaec66ecd69acfd4470058a6d6c40af9d694c6e862829adb8cfadcb3",
+      "size": 883393,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_623/jacket_s_623.png",
+      "bundleName": "music/jacket/jacket_s_623",
+      "sha256": "164d154c53d9723d6531a919f45a829d143749e076c767017fa56ae2cd10e9ce",
+      "size": 1058622,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_624/jacket_s_624.png",
+      "bundleName": "music/jacket/jacket_s_624",
+      "sha256": "002d42c79f3d0dba27ad6b5e223aabbf209a6b9b72b8055b94146b78cfffc330",
+      "size": 987971,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_625/jacket_s_625.png",
+      "bundleName": "music/jacket/jacket_s_625",
+      "sha256": "509fe42463538c85f9bd7b74e45ee98fcceba60579f20535ee681620385dbfda",
+      "size": 426883,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_626/jacket_s_626.png",
+      "bundleName": "music/jacket/jacket_s_626",
+      "sha256": "616be5727f8aae5343ef1fcf02528fa0b10546185e13b480957e9c6883091a7d",
+      "size": 491338,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_627/jacket_s_627.png",
+      "bundleName": "music/jacket/jacket_s_627",
+      "sha256": "288aa5998c8f74dbc3630ebdc5930c34acc70aca93ba954bb2d09d67a071104a",
+      "size": 112489,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_628/jacket_s_628.png",
+      "bundleName": "music/jacket/jacket_s_628",
+      "sha256": "8311e0c97bc0376cd0cb1f6332a48d16dc7a35801bb53729c389f6118e501f96",
+      "size": 999019,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_629/jacket_s_629.png",
+      "bundleName": "music/jacket/jacket_s_629",
+      "sha256": "db3640847da9ac5a01159c965396b6bbbf378c61c8e2881ac02fe4d5ebea9b65",
+      "size": 430929,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_630/jacket_s_630.png",
+      "bundleName": "music/jacket/jacket_s_630",
+      "sha256": "bc2ee52cb65a511efc429e9fddaf8e23e92374e6e83cff6d1c242e6bf00cb94a",
+      "size": 826365,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_631/jacket_s_631.png",
+      "bundleName": "music/jacket/jacket_s_631",
+      "sha256": "b4706537c1ed0946be539c4920fe0cd2a2bed4ad03c1b66615cd9eed545f83c6",
+      "size": 419806,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_632/jacket_s_632.png",
+      "bundleName": "music/jacket/jacket_s_632",
+      "sha256": "3eae49672ff4f6ee141fdc72fed17c3920897e601afd6f585b7ddf1129aa7bb0",
+      "size": 780426,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_633/jacket_s_633.png",
+      "bundleName": "music/jacket/jacket_s_633",
+      "sha256": "ee9bcb16f28439a947cabf3ca84dec1676792d02138936cdc065bda1bfe6657c",
+      "size": 526251,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_634/jacket_s_634.png",
+      "bundleName": "music/jacket/jacket_s_634",
+      "sha256": "f4a140361e5cdddfb564050fd29a1467d7ef7f44f8cc87e23bf1220ed75fc1be",
+      "size": 731076,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_635/jacket_s_635.png",
+      "bundleName": "music/jacket/jacket_s_635",
+      "sha256": "f6647f9f26f73beaa21457324deea7edf8e66dcbe4f4571de34eab7d7571ee33",
+      "size": 407893,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_636/jacket_s_636.png",
+      "bundleName": "music/jacket/jacket_s_636",
+      "sha256": "916213729d7ad08e5254220de16395f51f93657e59943cdc10dc837f9d3f1af9",
+      "size": 518288,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_637/jacket_s_637.png",
+      "bundleName": "music/jacket/jacket_s_637",
+      "sha256": "2f28b03e7ebde47c82c0819c315d78531d7bbf8640223f512b2ff64be2083abe",
+      "size": 675758,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_638/jacket_s_638.png",
+      "bundleName": "music/jacket/jacket_s_638",
+      "sha256": "14ce7fbbb5ba20878ed7cc53074292c63bcaf6c64e0d081712242b1277d5cfae",
+      "size": 742906,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_639/jacket_s_639.png",
+      "bundleName": "music/jacket/jacket_s_639",
+      "sha256": "01626a34aa0adb05dd93a75650dd1cfaa2beac544c70b5a86e66119ff9659731",
+      "size": 369774,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_641/jacket_s_641.png",
+      "bundleName": "music/jacket/jacket_s_641",
+      "sha256": "42bd93e738c2e9251c7047fccfa1474881dcb5f5822fd5d092d032da48276c27",
+      "size": 134156,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_642/jacket_s_642.png",
+      "bundleName": "music/jacket/jacket_s_642",
+      "sha256": "fbb8a518226d03fdae048b829b53682553a3522ac3df49a1b3d001de83c53021",
+      "size": 454421,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_643/jacket_s_643.png",
+      "bundleName": "music/jacket/jacket_s_643",
+      "sha256": "c07da343ecabc4d6f6c8198361d3ff059b7c965b19db3d32fddfc848d9c16002",
+      "size": 976081,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_644/jacket_s_644.png",
+      "bundleName": "music/jacket/jacket_s_644",
+      "sha256": "1d55d69992ddadb2f08c935a25ed97f1ba097a8a76d64ede0e52c0d9a9c9fbcb",
+      "size": 479605,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_645/jacket_s_645.png",
+      "bundleName": "music/jacket/jacket_s_645",
+      "sha256": "40fae072e29d7b6e66648457126a746f17a5afda222c2c50dae8351520552f16",
+      "size": 509563,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_646/jacket_s_646.png",
+      "bundleName": "music/jacket/jacket_s_646",
+      "sha256": "ecde9383116950289c0f34ddbe072fa1ba4b29e7f2f5f2b79c45df42830886f0",
+      "size": 635547,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_647/jacket_s_647.png",
+      "bundleName": "music/jacket/jacket_s_647",
+      "sha256": "227ad148ba8bbb1acadbed4b5aab0b07e08486a70b8198e4e1af6fa662f13e7b",
+      "size": 322855,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_648/jacket_s_648.png",
+      "bundleName": "music/jacket/jacket_s_648",
+      "sha256": "deb4e03106332c75453e566a6ff43acf58a06f3e469a49614448636b5a858032",
+      "size": 498460,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_649/jacket_s_649.png",
+      "bundleName": "music/jacket/jacket_s_649",
+      "sha256": "5225a4474038ec4818470d0a7bd5f3b36039751a39f93e62ee60ea85c801f1c7",
+      "size": 907758,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_650/jacket_s_650.png",
+      "bundleName": "music/jacket/jacket_s_650",
+      "sha256": "dfd0aa2e3bc8ef42168701e1e4b1f5fb33769770b95fcfa724e7bd36ea7c5438",
+      "size": 37926,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_651/jacket_s_651.png",
+      "bundleName": "music/jacket/jacket_s_651",
+      "sha256": "408ac6bbc11089776d1ace1a05d0135503fce7be1208700c5f1d35958dcb7755",
+      "size": 553963,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_652/jacket_s_652.png",
+      "bundleName": "music/jacket/jacket_s_652",
+      "sha256": "527213ac68b517e4c4fca5f07557206a9892af92f505074e14f991fd6f9fdedf",
+      "size": 837715,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_653/jacket_s_653.png",
+      "bundleName": "music/jacket/jacket_s_653",
+      "sha256": "1e01735c316444356713c56a92b59648be4acc9b01d1048407f0ca7f63ad59a1",
+      "size": 304385,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_654/jacket_s_654.png",
+      "bundleName": "music/jacket/jacket_s_654",
+      "sha256": "be3cc5d534afd6423e355ccdd94efbf4d07d433792a46d340b6d38b4b25b8b78",
+      "size": 1074682,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_655/jacket_s_655.png",
+      "bundleName": "music/jacket/jacket_s_655",
+      "sha256": "4d1de6051c3343c93f1d9ff4cd7283a9e231fffe624a2bcf4b651fa11bf60b7b",
+      "size": 509718,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_656/jacket_s_656.png",
+      "bundleName": "music/jacket/jacket_s_656",
+      "sha256": "045d95c8d573a5ce827ccc101234a27b0ca413ca6576733eea930331c5038a21",
+      "size": 916546,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_658/jacket_s_658.png",
+      "bundleName": "music/jacket/jacket_s_658",
+      "sha256": "de168565b2a28a3fdb86fb963a57c79369080a260441c89fb9a07e535ddf588c",
+      "size": 833784,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_659/jacket_s_659.png",
+      "bundleName": "music/jacket/jacket_s_659",
+      "sha256": "80c95fc0c9fa22697c635c4f7d6b73fa196baf9287433f00860c5beb67c32aed",
+      "size": 727191,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_660/jacket_s_660.png",
+      "bundleName": "music/jacket/jacket_s_660",
+      "sha256": "ffa6a410d0bb03fb5f4852e136a5bbfcc0a6b073ff062fcc07a925a2e9922bf5",
+      "size": 651446,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_661/jacket_s_661.png",
+      "bundleName": "music/jacket/jacket_s_661",
+      "sha256": "a9c478ff8815a85c6b33ec40a9338d92b6698b9f2b4ee572a26f3e1f1ac6d21e",
+      "size": 451129,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_662/jacket_s_662.png",
+      "bundleName": "music/jacket/jacket_s_662",
+      "sha256": "5fb3b36b4342c0e02ab9bd9126cd3f740a91fbdda898386fd666592e26f70a87",
+      "size": 481599,
+      "width": 740,
+      "height": 739
+    },
+    {
+      "path": "jacket_s_663/jacket_s_663.png",
+      "bundleName": "music/jacket/jacket_s_663",
+      "sha256": "d10b7d1d5783113ff542f850c2431fab2726d1ae837c1c81f4cd8c9e35410451",
+      "size": 661158,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_664/jacket_s_664.png",
+      "bundleName": "music/jacket/jacket_s_664",
+      "sha256": "235dc9a0f24dd4ae662509f34469b803ecd912b275a4c188abd877697e25752b",
+      "size": 226515,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_665/jacket_s_665.png",
+      "bundleName": "music/jacket/jacket_s_665",
+      "sha256": "077ec79ebe41a491c90f4a0850b14ab45e94beb55dd0a32b32a613ca8b532bd4",
+      "size": 102558,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_666/jacket_s_666.png",
+      "bundleName": "music/jacket/jacket_s_666",
+      "sha256": "dad838e5b30b72c1ef5985c170ab96d6076076e3d3912fa718feadbe2b383d15",
+      "size": 131493,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_667/jacket_s_667.png",
+      "bundleName": "music/jacket/jacket_s_667",
+      "sha256": "574ad48ef1d73895142adc8312554d06d7b0e94a8629f3c531f849ef73b8cb5a",
+      "size": 158549,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_668/jacket_s_668.png",
+      "bundleName": "music/jacket/jacket_s_668",
+      "sha256": "8ffc9f045c0a9dbe9b4dc71484eadd8dce768d051e28392bc55b48533dd310fb",
+      "size": 199094,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_669/jacket_s_669.png",
+      "bundleName": "music/jacket/jacket_s_669",
+      "sha256": "36b148dd9aaf5448e18ac704ce455f4aa306f4f103aba60db240d8a7d21090a7",
+      "size": 623045,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_670/jacket_s_670.png",
+      "bundleName": "music/jacket/jacket_s_670",
+      "sha256": "7281c51d7d3694bf2c78d9e4042e0a0691445f02abeb7349ba0dd6a258ecc1b5",
+      "size": 531307,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_671/jacket_s_671.png",
+      "bundleName": "music/jacket/jacket_s_671",
+      "sha256": "b72af8a93f3d373878fed50bc6a13c74201d4fbe68de8752582d2e8f78c95d37",
+      "size": 558474,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_672/jacket_s_672.png",
+      "bundleName": "music/jacket/jacket_s_672",
+      "sha256": "70a1155c189e38e5a64499c1793572cc2d4a93480797d29af619b9ec55b900ae",
+      "size": 293866,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_674/jacket_s_674.png",
+      "bundleName": "music/jacket/jacket_s_674",
+      "sha256": "ddcfcf4c15065e4dab5d6bedaefc0515f4e2c4ef28b6015a3cca91da7b89da6a",
+      "size": 807193,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_675/jacket_s_675.png",
+      "bundleName": "music/jacket/jacket_s_675",
+      "sha256": "616b828e5511317878a2a91554326866da22c3431b364823f34f1d91b388f652",
+      "size": 820433,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_676/jacket_s_676.png",
+      "bundleName": "music/jacket/jacket_s_676",
+      "sha256": "5c4e9199a27f511f70c19dee2d1f65983884358820da6355959da79c3025715a",
+      "size": 836706,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_677/jacket_s_677.png",
+      "bundleName": "music/jacket/jacket_s_677",
+      "sha256": "17b787c002ebfe4678e3c9af19628de8a6ae82b018f859659f4bf7fe88b6f76f",
+      "size": 513560,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_678/jacket_s_678.png",
+      "bundleName": "music/jacket/jacket_s_678",
+      "sha256": "c2f4ffde6c62497881897b42df50dafdd18d438844b85848522503d599408797",
+      "size": 503279,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_679/jacket_s_679.png",
+      "bundleName": "music/jacket/jacket_s_679",
+      "sha256": "dafaea64f018aad9bf8bf6dd5f6a21ee3b28285e73f005fef2b952a2da6b774a",
+      "size": 719587,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_680/jacket_s_680.png",
+      "bundleName": "music/jacket/jacket_s_680",
+      "sha256": "a135856ddfd37c636048f2822451f8b64446a415bb67feb0cb0b56a11994bffc",
+      "size": 276969,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_681/jacket_s_681.png",
+      "bundleName": "music/jacket/jacket_s_681",
+      "sha256": "5ae15344b6c2a1eee06c5ed4056dc90b7adfe23f79dfa8b64250fa3ddff8ae50",
+      "size": 282091,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_682/jacket_s_682.png",
+      "bundleName": "music/jacket/jacket_s_682",
+      "sha256": "f54b66383d40b13825bd050ddcd49e9dffe98247869837a0e1c3fd953463146b",
+      "size": 282973,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_683/jacket_s_683.png",
+      "bundleName": "music/jacket/jacket_s_683",
+      "sha256": "345830413b0e9dff8de17cbf08adee3673c90b2cd53dbbd3da1417af9ffd6bcf",
+      "size": 365454,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_684/jacket_s_684.png",
+      "bundleName": "music/jacket/jacket_s_684",
+      "sha256": "8fb4a3d49b1600bc3ccf0e96a8b9bf9e1e253468b96aba4b2d09339c552799b8",
+      "size": 1009153,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_685/jacket_s_685.png",
+      "bundleName": "music/jacket/jacket_s_685",
+      "sha256": "ee4bd7a9de6510f0f35e315fe2224e4b6b271a5683314c714f60763f5cdf3174",
+      "size": 888226,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_686/jacket_s_686.png",
+      "bundleName": "music/jacket/jacket_s_686",
+      "sha256": "1dfb6b5a5ffcec797841cb5b433d9e85a7feb30d0daf4f47a71e72a7473a9789",
+      "size": 549885,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_687/jacket_s_687.png",
+      "bundleName": "music/jacket/jacket_s_687",
+      "sha256": "67027c0952b0681a60666edf023d592aab286493e0c452d28af5ee5937b25d82",
+      "size": 714891,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_688/jacket_s_688.png",
+      "bundleName": "music/jacket/jacket_s_688",
+      "sha256": "7bdc2bdf1253971833d932d8cfed2c5feffce5f3b4072c976fda1a3a564d4cd5",
+      "size": 603652,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_689/jacket_s_689.png",
+      "bundleName": "music/jacket/jacket_s_689",
+      "sha256": "c2d25962005a8ea375c444fa98c07dd9e4b481a6de80ca368f78cc0af5fdf050",
+      "size": 498959,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_690/jacket_s_690.png",
+      "bundleName": "music/jacket/jacket_s_690",
+      "sha256": "e85aabec823f96226030756739d40805af044911170f91c5accec6655fa9ce63",
+      "size": 163131,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_691/jacket_s_691.png",
+      "bundleName": "music/jacket/jacket_s_691",
+      "sha256": "5f6f454ca16693ffa0b0af7a6225b7e421e7fa51888db7251137fd030db96a45",
+      "size": 200986,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_692/jacket_s_692.png",
+      "bundleName": "music/jacket/jacket_s_692",
+      "sha256": "88df707d72de3cd0c48c13d9e81ddfdf7b90f7eff32fdd98d7dbf6642f150a2b",
+      "size": 880513,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_693/jacket_s_693.png",
+      "bundleName": "music/jacket/jacket_s_693",
+      "sha256": "d043603363af2e84d40896f4ae8576ea7caed5f647120688ae9e2d0b7f574623",
+      "size": 757967,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_695/jacket_s_695.png",
+      "bundleName": "music/jacket/jacket_s_695",
+      "sha256": "3a77f4639332f26a75b635aaa44afce3ba7693a971b140b7f1a246cdf4cc88ec",
+      "size": 682151,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_696/jacket_s_696.png",
+      "bundleName": "music/jacket/jacket_s_696",
+      "sha256": "817f81d31e982032084bc01cfcdd45c7dda4c9eea1fb529ca245c03ce9826202",
+      "size": 184880,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_697/jacket_s_697.png",
+      "bundleName": "music/jacket/jacket_s_697",
+      "sha256": "ffb6c1bcb4a94f6172d4186791df0f9d448920c776b8ae9be0101d7fefff922a",
+      "size": 742873,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_698/jacket_s_698.png",
+      "bundleName": "music/jacket/jacket_s_698",
+      "sha256": "d511950490dc4e58c685d41abee767beac347ee24be353cfadc672db95b43670",
+      "size": 1213186,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_699/jacket_s_699.png",
+      "bundleName": "music/jacket/jacket_s_699",
+      "sha256": "3127075bdc553abee2b839834dff2431d149bcd3bcfb5ad49b704e847e300bf4",
+      "size": 472643,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_700/jacket_s_700.png",
+      "bundleName": "music/jacket/jacket_s_700",
+      "sha256": "f81c78f28f709cc9fbf7c0ebcf11a37addab691ab81934a84d40cea466e74a8b",
+      "size": 638983,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_702/jacket_s_702.png",
+      "bundleName": "music/jacket/jacket_s_702",
+      "sha256": "644634bb2fa4c9bd9ff1733c3544cd12f607a687e3111dd456091ce63bd13a99",
+      "size": 608419,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_703/jacket_s_703.png",
+      "bundleName": "music/jacket/jacket_s_703",
+      "sha256": "8306ff6efb88fc74284cc20b45cbb6fbb5185a90093a2f072be3fba6d3b047d2",
+      "size": 506180,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_704/jacket_s_704.png",
+      "bundleName": "music/jacket/jacket_s_704",
+      "sha256": "6a9cc65d11ca0a10938c2d809466f56f821f635f971472216f37034f7c85eaee",
+      "size": 71293,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_705/jacket_s_705.png",
+      "bundleName": "music/jacket/jacket_s_705",
+      "sha256": "407a063e6dfa68a4bf4dc730e7879f266b7c06c047f954089869bdabe3f621e6",
+      "size": 470467,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_706/jacket_s_706.png",
+      "bundleName": "music/jacket/jacket_s_706",
+      "sha256": "2702f948d2307658692adde42b276401b387633dd4afbeefde5fb2a00b928d6f",
+      "size": 592971,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_707/jacket_s_707.png",
+      "bundleName": "music/jacket/jacket_s_707",
+      "sha256": "7d1e600f37ed307bc0d8459c7127891383565cb7f7435ab08a2ecdbf55511653",
+      "size": 716972,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_708/jacket_s_708.png",
+      "bundleName": "music/jacket/jacket_s_708",
+      "sha256": "24a7ad628f78bbc7cff8d127ec7c75d1821297d3c3b82a1f6aac6759c1e8601d",
+      "size": 660284,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_709/jacket_s_709.png",
+      "bundleName": "music/jacket/jacket_s_709",
+      "sha256": "011aba63f47218f35f8e05421e8199c6d77e748ed0b05b9bd0f4cddd6a80eac9",
+      "size": 436018,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_710/jacket_s_710.png",
+      "bundleName": "music/jacket/jacket_s_710",
+      "sha256": "47c2337765da7897a98b44cd735f5c3b7cd57f676791871fdcd061a7c205e1d1",
+      "size": 416441,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_711/jacket_s_711.png",
+      "bundleName": "music/jacket/jacket_s_711",
+      "sha256": "ea82242efcfbe33f233aa38049bb8cedd6823ba75b7ed4a3404d600c069bff4a",
+      "size": 1129725,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_712/jacket_s_712.png",
+      "bundleName": "music/jacket/jacket_s_712",
+      "sha256": "39b4311f713535d403f365fa629568299d677a8ad520413cf73f9cfd82aaf540",
+      "size": 152953,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_713/jacket_s_713.png",
+      "bundleName": "music/jacket/jacket_s_713",
+      "sha256": "1697cf37a713494c6a4953b11737f6eead5fd7b7790469e4d9b712a25fb78c08",
+      "size": 251876,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_714/jacket_s_714.png",
+      "bundleName": "music/jacket/jacket_s_714",
+      "sha256": "79e6b54d62f84cb97ae63663598f405e589d06f15c8072d98dae8100f2218e0e",
+      "size": 1169142,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_715/jacket_s_715.png",
+      "bundleName": "music/jacket/jacket_s_715",
+      "sha256": "34312620efcdaa8d374d01ccc17b5c8aba6c617b2ea14f2b87a33bdbfbbcec82",
+      "size": 844282,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_716/jacket_s_716.png",
+      "bundleName": "music/jacket/jacket_s_716",
+      "sha256": "7f93602ceb5fda165690da091faba0d2dae12ea0d1b36eaf2835463c7df1024f",
+      "size": 815713,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_717/jacket_s_717.png",
+      "bundleName": "music/jacket/jacket_s_717",
+      "sha256": "69144b2bb6f35cb693bf9ce45289258c45e30477128bd55d67abf132cd40ff53",
+      "size": 1255297,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_718/jacket_s_718.png",
+      "bundleName": "music/jacket/jacket_s_718",
+      "sha256": "779012e5166136087ad9ecf16c75a59e4c0d96b64ad24a7e4dbcb7863182a8d3",
+      "size": 655358,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_719/jacket_s_719.png",
+      "bundleName": "music/jacket/jacket_s_719",
+      "sha256": "cdbe6dbf19afed6315460782c5ca6e8d11d75e1fbd41f8b2c27bedf544d9ba86",
+      "size": 727903,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_720/jacket_s_720.png",
+      "bundleName": "music/jacket/jacket_s_720",
+      "sha256": "eba0905f5b9d3130182fcbd3d4b88c826f0bac88a8939418acc11ff008a97047",
+      "size": 685813,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_721/jacket_s_721.png",
+      "bundleName": "music/jacket/jacket_s_721",
+      "sha256": "a77d94b395817b31af1fff1b69d8bd1b6765368c1b4dabe5e32df4ca8dd80ae8",
+      "size": 661353,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_722/jacket_s_722.png",
+      "bundleName": "music/jacket/jacket_s_722",
+      "sha256": "ef7c62aac241f810c580680400c2a0c57d7966df9485b346978e50903d552b02",
+      "size": 581002,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_723/jacket_s_723.png",
+      "bundleName": "music/jacket/jacket_s_723",
+      "sha256": "4b5ba317fed81d9b776d28bcae89db9a1d6852b6a24183d7d104204d9a129c2f",
+      "size": 458200,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_724/jacket_s_724.png",
+      "bundleName": "music/jacket/jacket_s_724",
+      "sha256": "883c7113987b96f4aa67e27707aa31460072ed390a44532e1bb0929e806666e1",
+      "size": 1053725,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_726/jacket_s_726.png",
+      "bundleName": "music/jacket/jacket_s_726",
+      "sha256": "d4e68a0b059ec05f2b4a2f380a3fb4569f0d79a5186d7abf6a347e6dbad56066",
+      "size": 592428,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_727/jacket_s_727.png",
+      "bundleName": "music/jacket/jacket_s_727",
+      "sha256": "81c131f70541c0104b2a09448c6d51a7fadc92b986d632aed2583185dbbb2554",
+      "size": 374628,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_728/jacket_s_728.png",
+      "bundleName": "music/jacket/jacket_s_728",
+      "sha256": "7af393b384c1b48f6b763f93dbc1d99e9d4cd27577e764bdcdea7b5cbf4ee1cd",
+      "size": 580881,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_729/jacket_s_729.png",
+      "bundleName": "music/jacket/jacket_s_729",
+      "sha256": "b2907791f280d4cc0f3bd5a30b14bbe96983497ca0cd44b738c5bce08237a84d",
+      "size": 407181,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_730/jacket_s_730.png",
+      "bundleName": "music/jacket/jacket_s_730",
+      "sha256": "1091bbab3f6b2f4fd2f7ac17de5c509012d10e2c564a33c039077c87b81f5d13",
+      "size": 500966,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_731/jacket_s_731.png",
+      "bundleName": "music/jacket/jacket_s_731",
+      "sha256": "15e9e59ef53d8b20e077916452708d20fc869bf75f8e559d279638ee59d09718",
+      "size": 344309,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_732/jacket_s_732.png",
+      "bundleName": "music/jacket/jacket_s_732",
+      "sha256": "8edf0759335ee8195263024e1d6fb667dfe650d9b65e173518f14e4d63e01f3a",
+      "size": 895102,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_733/jacket_s_733.png",
+      "bundleName": "music/jacket/jacket_s_733",
+      "sha256": "ea3c9761e6807e2a4ea074b7b3af19f76fd9b28376fef5ddea5574e5a554bc86",
+      "size": 308137,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_734/jacket_s_734.png",
+      "bundleName": "music/jacket/jacket_s_734",
+      "sha256": "c38f7a33c7c2eceb2c28dce0b1373a4f328fad0446fb52d9d937683f3e7f57c8",
+      "size": 905859,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_735/jacket_s_735.png",
+      "bundleName": "music/jacket/jacket_s_735",
+      "sha256": "3fcee467d40458a73d22aa69b7eaa6d5175b58bc1ac7d3871dc452ff6a725eac",
+      "size": 784746,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_737/jacket_s_737.png",
+      "bundleName": "music/jacket/jacket_s_737",
+      "sha256": "b74d11beb05b568f1f5e66af79c28a465d60dbf612f41f196470e9be88f8fc0c",
+      "size": 568928,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_738/jacket_s_738.png",
+      "bundleName": "music/jacket/jacket_s_738",
+      "sha256": "7143b78a2ef47fae4c9c87f7eb2a4304e652d958257e95decfa1c60ab69121b5",
+      "size": 414578,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_739/jacket_s_739.png",
+      "bundleName": "music/jacket/jacket_s_739",
+      "sha256": "ccb8d2ba3d7a5a9fae9bb44fdd7efed3645490814e99b4b33cee69e826f6404c",
+      "size": 467209,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_740/jacket_s_740.png",
+      "bundleName": "music/jacket/jacket_s_740",
+      "sha256": "b992030b68750a9506bba4f819a876a3748bd09a7aeab1eadc59c6db064c8698",
+      "size": 821184,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_741/jacket_s_741.png",
+      "bundleName": "music/jacket/jacket_s_741",
+      "sha256": "0ef80d31761b97cb8c82dfe6405700109dc262e884477e6a7f914a2bf51f8b47",
+      "size": 507611,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_742/jacket_s_742.png",
+      "bundleName": "music/jacket/jacket_s_742",
+      "sha256": "26b3bcac7e54084c5bd1a4856981a920e074a557c632ac742316dde3edb73e35",
+      "size": 1026198,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_743/jacket_s_743.png",
+      "bundleName": "music/jacket/jacket_s_743",
+      "sha256": "6691572b1668a5ad7f46f4b5c1c19ab633028fd9e24327bc34a078e5285667ec",
+      "size": 168489,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_744/jacket_s_744.png",
+      "bundleName": "music/jacket/jacket_s_744",
+      "sha256": "cb5bbbdc9f701f483424a27dc12fe41a040236a9c1ea37433dc0059555ff8cf5",
+      "size": 714901,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_745/jacket_s_745.png",
+      "bundleName": "music/jacket/jacket_s_745",
+      "sha256": "2931f976876078d81f03be9e0f02e06689797d22c85c810665153f5eebe9eeac",
+      "size": 490500,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_746/jacket_s_746.png",
+      "bundleName": "music/jacket/jacket_s_746",
+      "sha256": "18908e0c118aefe4f84e86b9edecdeb2ffb382a677bf0acc565d70448859b1ba",
+      "size": 935195,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_747/jacket_s_747.png",
+      "bundleName": "music/jacket/jacket_s_747",
+      "sha256": "74b3149685c1cdd93db6733941c90cc4c1de6debd49a1c4f7df6fd19713b4689",
+      "size": 408135,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_748/jacket_s_748.png",
+      "bundleName": "music/jacket/jacket_s_748",
+      "sha256": "e54ccc85837eba0692bc2c356059ab2a4792bdd770828c1ee6fc2a8dd2769bae",
+      "size": 486760,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_749/jacket_s_749.png",
+      "bundleName": "music/jacket/jacket_s_749",
+      "sha256": "7b2e072dd432213b5a41048f3b4f81f995b5d501fa1ad9b8613591acaeabed59",
+      "size": 585705,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_750/jacket_s_750.png",
+      "bundleName": "music/jacket/jacket_s_750",
+      "sha256": "f5769a5190a06603089db995d320c7c141e982ed0394d1a18a5a0f166e172e0a",
+      "size": 678962,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_751/jacket_s_751.png",
+      "bundleName": "music/jacket/jacket_s_751",
+      "sha256": "a73d78bb7f36a398814fa6b7c555099da208ecac8675dfcee9c801c96b557786",
+      "size": 572780,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_752/jacket_s_752.png",
+      "bundleName": "music/jacket/jacket_s_752",
+      "sha256": "e96ef1e8f39401334502318478c711edcf976c3fd4cd19c6225bc3a243a825c9",
+      "size": 799570,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_753/jacket_s_753.png",
+      "bundleName": "music/jacket/jacket_s_753",
+      "sha256": "d7b3968f2619836a02bf4fb72b102209d559769b18facb286f86956aadf90eda",
+      "size": 815767,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_754/jacket_s_754.png",
+      "bundleName": "music/jacket/jacket_s_754",
+      "sha256": "bc430b58dcbd37bf9f0f2c857a972e304a9b533812cd4c87ea7bc6fcbcea5513",
+      "size": 1005458,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_755/jacket_s_755.png",
+      "bundleName": "music/jacket/jacket_s_755",
+      "sha256": "d1f491065d238c4a409fa2ba6fdf9619d37dad7bc702d3e488d8cc58816b8e2d",
+      "size": 753966,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_756/jacket_s_756.png",
+      "bundleName": "music/jacket/jacket_s_756",
+      "sha256": "d11281ba366769caa0bbc96ea43ee7ff8a66ab522169a65d47cd5c755e786928",
+      "size": 547174,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_757/jacket_s_757.png",
+      "bundleName": "music/jacket/jacket_s_757",
+      "sha256": "d614230cd2062c9e9a621338399f9d52dbb7892d53e124cd48b76f9d69c576f7",
+      "size": 729110,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_758/jacket_s_758.png",
+      "bundleName": "music/jacket/jacket_s_758",
+      "sha256": "abf75a00161fe8805e2446836501f33d5872314569bd10b04d4521d27b0a5c2e",
+      "size": 320898,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_759/jacket_s_759.png",
+      "bundleName": "music/jacket/jacket_s_759",
+      "sha256": "81b37a81052eb080456cce88cf00be7d3758143e8a204f4378c316899f11f18c",
+      "size": 373239,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_760/jacket_s_760.png",
+      "bundleName": "music/jacket/jacket_s_760",
+      "sha256": "890cb14d6dda3e9e88516f6f4d3be899e7ec5409e7459d910b10de5ef12c9626",
+      "size": 455086,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_761/jacket_s_761.png",
+      "bundleName": "music/jacket/jacket_s_761",
+      "sha256": "a726ba76b79f8cef1a13947367eea3ba16edf0caff6087236ca6a7dfe5f3cc51",
+      "size": 903547,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_763/jacket_s_763.png",
+      "bundleName": "music/jacket/jacket_s_763",
+      "sha256": "95fbe1ce1b52af56f0524381d084fd333616fa03511101d758ddfe5f1a808c5f",
+      "size": 177927,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_764/jacket_s_764.png",
+      "bundleName": "music/jacket/jacket_s_764",
+      "sha256": "0cbf7f7d7ab1eb92a3a47e4a77c6951b732662a98aa0db0d33b26bc28324ca41",
+      "size": 775692,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_765/jacket_s_765_org.png",
+      "bundleName": "music/jacket/jacket_s_765",
+      "sha256": "54f762cffdd399a3efb23e690615f9be0fd418bb32852f0fc372c37dcb4d99f2",
+      "size": 790187,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_765/jacket_s_765.png",
+      "bundleName": "music/jacket/jacket_s_765",
+      "sha256": "2dfc438d187dc9f8e362c45e027c88cb73a234d7d42485e1df0712af557e35e0",
+      "size": 621944,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_766/jacket_s_766.png",
+      "bundleName": "music/jacket/jacket_s_766",
+      "sha256": "0ce2f9f60e0877d1d83ea027864d57865875c731beea463ccc1fe5be5445b2b8",
+      "size": 981711,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_767/jacket_s_767.png",
+      "bundleName": "music/jacket/jacket_s_767",
+      "sha256": "990fd2cff463a0ddc33a809ddd5bcbce944a172a2a01a52440925ee37d0f87a3",
+      "size": 542033,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_773/jacket_s_773.png",
+      "bundleName": "music/jacket/jacket_s_773",
+      "sha256": "15614f07ea68df55da4f949652e8fbf528865377d55196e93d9d918de228de1d",
+      "size": 698825,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_774/jacket_s_774.png",
+      "bundleName": "music/jacket/jacket_s_774",
+      "sha256": "1ed872c9664eb5dd8692ae304b5d96affbfa1209779c5586ba47be74ad19b968",
+      "size": 627858,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_775/jacket_s_775.png",
+      "bundleName": "music/jacket/jacket_s_775",
+      "sha256": "3de2c07679680e462cdb914d28f413493c2e79fefe955a7f723c6e4233954330",
+      "size": 596133,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_776/jacket_s_776.png",
+      "bundleName": "music/jacket/jacket_s_776",
+      "sha256": "d35d37b309a6ea5fd363f555023d7b0adf5f9a791aa847118c0ce3a89008be32",
+      "size": 737026,
+      "width": 740,
+      "height": 739
+    },
+    {
+      "path": "jacket_s_777/jacket_s_777.png",
+      "bundleName": "music/jacket/jacket_s_777",
+      "sha256": "222d490d671c43bd1d994c001f5447371e0ec92f5d44130f71ebcc0136d15413",
+      "size": 894875,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_782/jacket_s_782.png",
+      "bundleName": "music/jacket/jacket_s_782",
+      "sha256": "2364fc8a01becb9e4dfd0987f87406e7ef32b96fd8e77551c3d25172365cacbd",
+      "size": 170677,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_783/jacket_s_783.png",
+      "bundleName": "music/jacket/jacket_s_783",
+      "sha256": "f36d203eee0ae0639b8ff58fd7128617a7dfc837dd068da7d871a2680bf10cf7",
+      "size": 831777,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_784/jacket_s_784.png",
+      "bundleName": "music/jacket/jacket_s_784",
+      "sha256": "810ac4ef8520d0d8ceea48b59bd8f684a5710d66fcf0222e4057a24da6f6be82",
+      "size": 426455,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_788/jacket_s_788.png",
+      "bundleName": "music/jacket/jacket_s_788",
+      "sha256": "ec1e9e3421a18588555512ebad0cb3b7b0297c9df746215b4e912dda49bab42b",
+      "size": 717731,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_789/jacket_s_789.png",
+      "bundleName": "music/jacket/jacket_s_789",
+      "sha256": "f45b59c42d396848d996fe9805a0259e5b006b61bf4fa8dcaa43aa58c68f1c8a",
+      "size": 221725,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_790/jacket_s_790.png",
+      "bundleName": "music/jacket/jacket_s_790",
+      "sha256": "82466b0221eb3a546315cf7856c23c5a7b7e8017eb07e68f897904279c3cc5ff",
+      "size": 471574,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_791/jacket_s_791.png",
+      "bundleName": "music/jacket/jacket_s_791",
+      "sha256": "f501786bcb05a8bf18a325e39f55969c1af5e0fc58371cbf75e039d91226fe01",
+      "size": 157393,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_792/jacket_s_792.png",
+      "bundleName": "music/jacket/jacket_s_792",
+      "sha256": "2354a8864142f57b6b4741b2fef18b348b2285ff84c5e73fbff6cf35ba7909a1",
+      "size": 706780,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_793/jacket_s_793.png",
+      "bundleName": "music/jacket/jacket_s_793",
+      "sha256": "c60acc8a61051634dc787a4ab005bc58c747a47f3a6e548aa5e4e6dc279ee32b",
+      "size": 247346,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_794/jacket_s_794.png",
+      "bundleName": "music/jacket/jacket_s_794",
+      "sha256": "a3d0d693c22d6020952ecadfa7ec9d1e10a20f2339bfe60201d6a27bc745e2f8",
+      "size": 394720,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_795/jacket_s_795.png",
+      "bundleName": "music/jacket/jacket_s_795",
+      "sha256": "df01b6ec790dabbc361abcbbad27d3038c0ad416c919a0f470a590f3bcc27191",
+      "size": 143385,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_796/jacket_s_796.png",
+      "bundleName": "music/jacket/jacket_s_796",
+      "sha256": "70d11d0f7275bc94df61627b04f803ef31a1545320f581c805616b03af013deb",
+      "size": 376266,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_802/jacket_s_802.png",
+      "bundleName": "music/jacket/jacket_s_802",
+      "sha256": "b9718c1665c650f7f4dfbe9d838640913ea85c76d57060b310fe039133db9c78",
+      "size": 659036,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_803/jacket_s_803.png",
+      "bundleName": "music/jacket/jacket_s_803",
+      "sha256": "9393d0d1858b37250fdafd92a748a07156d217208dbff2e5ab9228efce80ee42",
+      "size": 851280,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_804/jacket_s_804.png",
+      "bundleName": "music/jacket/jacket_s_804",
+      "sha256": "0bcb77de5c6269d2df5875b532a6791d8d5879b07fb0ab9ac30256db5d73cf87",
+      "size": 1005322,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_805/jacket_s_805.png",
+      "bundleName": "music/jacket/jacket_s_805",
+      "sha256": "0223117ac2294d57986dbdbd3667b83ed06fe3c85b6ec1d076f7e8912ecf24a8",
+      "size": 755830,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_809/jacket_s_809.png",
+      "bundleName": "music/jacket/jacket_s_809",
+      "sha256": "1edb1cc7389b116d984c033a5b01c08f924288ed9246dc9718ed5e8943c87352",
+      "size": 456181,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_810/jacket_s_810.png",
+      "bundleName": "music/jacket/jacket_s_810",
+      "sha256": "7c0ecb7a6584a59bddb7fde7de2c0a9226846f2949521e8c0cb97b9507259a87",
+      "size": 712426,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_811/jacket_s_811.png",
+      "bundleName": "music/jacket/jacket_s_811",
+      "sha256": "91b44c29660c2ed37065ed186ba417c0a6f9793b844b6b396832ece89033df24",
+      "size": 624488,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_812/jacket_s_812.png",
+      "bundleName": "music/jacket/jacket_s_812",
+      "sha256": "3d6bd7191ba7b8edd21c1aa0a0e4ba1b2b735544305f4ef022d826d650cbbba5",
+      "size": 346384,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_813/jacket_s_813.png",
+      "bundleName": "music/jacket/jacket_s_813",
+      "sha256": "318de093a63d3a5a6e9b5fb0e8f4c9a9fa3dac9849bb26a9aefcd155510c8be4",
+      "size": 851840,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_814/jacket_s_814.png",
+      "bundleName": "music/jacket/jacket_s_814",
+      "sha256": "3066b458883af3a4067ae4c8cb5b3088c4a22625cb6c8a3a0705099cf2f88bc7",
+      "size": 353293,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_824/jacket_s_824.png",
+      "bundleName": "music/jacket/jacket_s_824",
+      "sha256": "cfe342ac6a753e5f2e78bebd8729a06dac8d4d4da095c06534b09252ebf0b3e5",
+      "size": 695754,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_825/jacket_s_825.png",
+      "bundleName": "music/jacket/jacket_s_825",
+      "sha256": "ac074b6fe7220b36fe0549cb523741e29a79ac4ca5742d0045df66839546bdb6",
+      "size": 406372,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_826/jacket_s_826.png",
+      "bundleName": "music/jacket/jacket_s_826",
+      "sha256": "5a1531f2d14cec656f3f582f0ff1592308ed073ded1b5bf1127af0274363884e",
+      "size": 742437,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_828/jacket_s_828.png",
+      "bundleName": "music/jacket/jacket_s_828",
+      "sha256": "994e438d8a76cdff298df34075ee78805b14fdf26b8ce8efb37eb216c49de343",
+      "size": 180186,
+      "width": 740,
+      "height": 740
+    },
+    {
+      "path": "jacket_s_830/jacket_s_830.png",
+      "bundleName": "music/jacket/jacket_s_830",
+      "sha256": "2552eb2c0b76d606338e4f455bab5bd18276156f10f1ba12134d331dfddc4bc9",
+      "size": 303216,
+      "width": 740,
+      "height": 740
+    }
+  ]
+}
